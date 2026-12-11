@@ -1,0 +1,24 @@
+{
+  "product": {
+    "id": "string",
+    "title": "string",
+    "description": "string",
+    "category": "string",
+    "price": "INR number",
+    "stock": "integer >= 0",
+    "version": "positive integer"
+  },
+  "event": {
+    "id": "string",
+    "timestamp": "ISO 8601 UTC",
+    "type": "search | view | purchase",
+    "user_id": "anonymous ID",
+    "product_id": "product ID",
+    "query": "string (search only)"
+  },
+  "generator": {
+    "seed": 5206,
+    "productCount": 1000,
+    "eventCount": 360
+  }
+}

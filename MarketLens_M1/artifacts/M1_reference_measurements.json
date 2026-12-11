@@ -1,0 +1,792 @@
+{
+  "project": "MarketLens M1",
+  "catalogueSeed": 5206,
+  "generated": "2026-11-23T05:06:41.862Z",
+  "measuredOn": {
+    "runtime": "Node.js v22.16.0",
+    "platform": "linux",
+    "arch": "x64",
+    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "cores": 5,
+    "ramGiB": 6,
+    "timing": "performance.now(), calibrated repeated calls, median of controlled samples"
+  },
+  "session1": {
+    "manualExpectedIds": [
+      "P00001",
+      "P00003",
+      "P00006",
+      "P00007",
+      "P00008"
+    ],
+    "manualObservedIds": [
+      "P00001",
+      "P00003",
+      "P00006",
+      "P00007",
+      "P00008"
+    ],
+    "costModel": {
+      "ramOperations": 20,
+      "externalBlockReads": 3,
+      "pramWork": 20,
+      "idealSpan": 7,
+      "cacheObliviousNote": "Sequential traversal has good locality without cache-specific tuning; modelled block transfers still depend on B."
+    },
+    "scaling": [
+      {
+        "size": 20,
+        "recordsVisited": 20,
+        "blocks": 3,
+        "expected": 5,
+        "observed": 5
+      },
+      {
+        "size": 1000,
+        "recordsVisited": 1000,
+        "blocks": 125,
+        "expected": 54,
+        "observed": 54
+      },
+      {
+        "size": 5000,
+        "recordsVisited": 5000,
+        "blocks": 625,
+        "expected": 268,
+        "observed": 268
+      }
+    ],
+    "correct": true
+  },
+  "session2": {
+    "count": 12000,
+    "repeats": 14,
+    "visits": 168000,
+    "sequentialMs": 0.3107749999999996,
+    "scatteredMs": 0.39027049999999974,
+    "branchLightMs": 0.28056462500000023,
+    "hits": 39704,
+    "consistent": true,
+    "rawSamples": {
+      "sequential": [
+        0.30950674999999883,
+        0.2809615000000001,
+        0.3131434999999989,
+        0.3212969999999995,
+        0.32427525000000124,
+        0.2895017500000012,
+        0.3107749999999996
+      ],
+      "scattered": [
+        0.33648724999999935,
+        0.38143725000000117,
+        0.9198299999999993,
+        0.39027049999999974,
+        0.6884064999999993,
+        0.7767114999999976,
+        0.3891011249999998
+      ],
+      "branchLight": [
+        0.28056462500000023,
+        0.27419693750000107,
+        0.2777259999999995,
+        0.2872923125,
+        0.3009746249999985,
+        0.2875914374999997,
+        0.26649600000000007
+      ]
+    },
+    "note": "Browser timings are observations, not CPU cache-miss, branch-mispredict or SIMD hardware counters.",
+    "guidedTrace": {
+      "bytes": 6400000,
+      "transferMs": 0.5333333333333333,
+      "kernelMs": 0.12,
+      "totalGpuMs": 0.6533333333333333,
+      "localMs": 9,
+      "remoteMs": 18,
+      "mode": "illustrative assumptions; not hardware measurements"
+    }
+  },
+  "session3": {
+    "appends": 18,
+    "totalCopies": 31,
+    "totalWork": 49,
+    "amortizedMax": 3,
+    "copyBound": 35,
+    "creditsNonnegative": true,
+    "trace": [
+      {
+        "append": 1,
+        "capacity": 1,
+        "copied": 0,
+        "actual": 1,
+        "potential": 1,
+        "amortized": 2
+      },
+      {
+        "append": 2,
+        "capacity": 2,
+        "copied": 1,
+        "actual": 2,
+        "potential": 2,
+        "amortized": 3
+      },
+      {
+        "append": 3,
+        "capacity": 4,
+        "copied": 2,
+        "actual": 3,
+        "potential": 2,
+        "amortized": 3
+      },
+      {
+        "append": 4,
+        "capacity": 4,
+        "copied": 0,
+        "actual": 1,
+        "potential": 4,
+        "amortized": 3
+      },
+      {
+        "append": 5,
+        "capacity": 8,
+        "copied": 4,
+        "actual": 5,
+        "potential": 2,
+        "amortized": 3
+      },
+      {
+        "append": 6,
+        "capacity": 8,
+        "copied": 0,
+        "actual": 1,
+        "potential": 4,
+        "amortized": 3
+      },
+      {
+        "append": 7,
+        "capacity": 8,
+        "copied": 0,
+        "actual": 1,
+        "potential": 6,
+        "amortized": 3
+      },
+      {
+        "append": 8,
+        "capacity": 8,
+        "copied": 0,
+        "actual": 1,
+        "potential": 8,
+        "amortized": 3
+      },
+      {
+        "append": 9,
+        "capacity": 16,
+        "copied": 8,
+        "actual": 9,
+        "potential": 2,
+        "amortized": 3
+      },
+      {
+        "append": 10,
+        "capacity": 16,
+        "copied": 0,
+        "actual": 1,
+        "potential": 4,
+        "amortized": 3
+      },
+      {
+        "append": 11,
+        "capacity": 16,
+        "copied": 0,
+        "actual": 1,
+        "potential": 6,
+        "amortized": 3
+      },
+      {
+        "append": 12,
+        "capacity": 16,
+        "copied": 0,
+        "actual": 1,
+        "potential": 8,
+        "amortized": 3
+      },
+      {
+        "append": 13,
+        "capacity": 16,
+        "copied": 0,
+        "actual": 1,
+        "potential": 10,
+        "amortized": 3
+      },
+      {
+        "append": 14,
+        "capacity": 16,
+        "copied": 0,
+        "actual": 1,
+        "potential": 12,
+        "amortized": 3
+      },
+      {
+        "append": 15,
+        "capacity": 16,
+        "copied": 0,
+        "actual": 1,
+        "potential": 14,
+        "amortized": 3
+      },
+      {
+        "append": 16,
+        "capacity": 16,
+        "copied": 0,
+        "actual": 1,
+        "potential": 16,
+        "amortized": 3
+      },
+      {
+        "append": 17,
+        "capacity": 32,
+        "copied": 16,
+        "actual": 17,
+        "potential": 2,
+        "amortized": 3
+      },
+      {
+        "append": 18,
+        "capacity": 32,
+        "copied": 0,
+        "actual": 1,
+        "potential": 4,
+        "amortized": 3
+      }
+    ]
+  },
+  "session4": {
+    "bits": 3,
+    "seed": 5206,
+    "rows": 20,
+    "hashBuckets": 8,
+    "naiveComparisons": 190,
+    "candidateChecks": 22,
+    "collisionChecks": 21,
+    "duplicates": [
+      {
+        "left": "P00017",
+        "right": "P00018",
+        "hash": 7
+      }
+    ],
+    "falseCandidates": [
+      {
+        "left": "P00002",
+        "right": "P00007",
+        "hash": 2
+      },
+      {
+        "left": "P00001",
+        "right": "P00008",
+        "hash": 3
+      },
+      {
+        "left": "P00005",
+        "right": "P00009",
+        "hash": 1
+      },
+      {
+        "left": "P00002",
+        "right": "P00010",
+        "hash": 2
+      },
+      {
+        "left": "P00007",
+        "right": "P00010",
+        "hash": 2
+      },
+      {
+        "left": "P00005",
+        "right": "P00011",
+        "hash": 1
+      },
+      {
+        "left": "P00009",
+        "right": "P00011",
+        "hash": 1
+      },
+      {
+        "left": "P00003",
+        "right": "P00012",
+        "hash": 6
+      }
+    ],
+    "expectedPairCollisionProbability": 0.125,
+    "note": "Expected collision probability assumes approximately uniform independent hash outputs; exact text comparison remains authoritative.",
+    "forcedCollision": {
+      "a": "demo listing number 0",
+      "b": "demo listing number 8",
+      "hash": 1,
+      "notEqual": true
+    }
+  },
+  "session5": {
+    "size": 1000,
+    "queries": 64,
+    "trials": 7,
+    "baselineStages": [
+      {
+        "name": "Record validation",
+        "ms": 0.01027698046875003,
+        "share": 0.0005394373917292221
+      },
+      {
+        "name": "Description normalization",
+        "ms": 0.1857112499999971,
+        "share": 0.009747959784432342
+      },
+      {
+        "name": "Repeated query scan",
+        "ms": 18.855305999999985,
+        "share": 0.9897126028238384
+      }
+    ],
+    "beforeMs": 18.855305999999985,
+    "afterMs": 2.6120990000000006,
+    "preprocessMs": 0.31916887500000257,
+    "expectedCount": 3120,
+    "observedCount": 3120,
+    "correct": true,
+    "improvementRatio": 7.218449989835753,
+    "rawSamples": {
+      "before": [
+        22.975547000000006,
+        18.890889999999956,
+        18.855305999999985,
+        18.06668400000001,
+        19.32309799999996,
+        18.544209000000023,
+        17.98344800000001
+      ],
+      "after": [
+        2.6120990000000006,
+        2.528733999999986,
+        2.4873610000000212,
+        2.6402609999999527,
+        2.476305000000025,
+        2.7751930000000016,
+        2.8418439999999805
+      ]
+    },
+    "change": "Precompute normalized description text once; keep exact substring semantics unchanged."
+  },
+  "session6": {
+    "rows": [
+      {
+        "size": 20,
+        "batch": 1,
+        "scanMs": 0.00026769653320311837,
+        "indexQueryMs": 0.0002390451660156251,
+        "indexBuildMs": 0.001303135742187489,
+        "indexTotalMs": 0.001542180908203114,
+        "scanChecks": 20,
+        "indexChecks": 2,
+        "matched": 1,
+        "correct": true,
+        "estIndexBytes": 320,
+        "scanSamples": [
+          0.0003044436035156278,
+          0.00026769653320311837,
+          0.00028873657226562155,
+          0.00022113989257811772,
+          0.00021589038085936818
+        ],
+        "indexSamples": [
+          0.0002390451660156251,
+          0.00029633789062499805,
+          0.00030967114257812733,
+          0.0001720869140625081,
+          0.00012950097656251602
+        ]
+      },
+      {
+        "size": 20,
+        "batch": 32,
+        "scanMs": 0.007803542968749966,
+        "indexQueryMs": 0.001810313476562464,
+        "indexBuildMs": 0.001303135742187489,
+        "indexTotalMs": 0.003113449218749953,
+        "scanChecks": 640,
+        "indexChecks": 137,
+        "matched": 97,
+        "correct": true,
+        "estIndexBytes": 320,
+        "scanSamples": [
+          0.008613585937500279,
+          0.007803542968749966,
+          0.00725255859375018,
+          0.007980093750000083,
+          0.006681542968749898
+        ],
+        "indexSamples": [
+          0.0018956269531249514,
+          0.0018206308593750054,
+          0.001810313476562464,
+          0.0017295087890624172,
+          0.0016803720703124636
+        ]
+      },
+      {
+        "size": 20,
+        "batch": 256,
+        "scanMs": 0.05711254687500045,
+        "indexQueryMs": 0.013748124999999778,
+        "indexBuildMs": 0.001303135742187489,
+        "indexTotalMs": 0.015051260742187267,
+        "scanChecks": 5120,
+        "indexChecks": 1166,
+        "matched": 826,
+        "correct": true,
+        "estIndexBytes": 320,
+        "scanSamples": [
+          0.05770546875000093,
+          0.05711254687500045,
+          0.058541421875000665,
+          0.0553093906249984,
+          0.051109328124999465
+        ],
+        "indexSamples": [
+          0.015276316406250157,
+          0.013748124999999778,
+          0.013559445312500085,
+          0.013950968749999682,
+          0.013664953124999712
+        ]
+      },
+      {
+        "size": 250,
+        "batch": 1,
+        "scanMs": 0.0012887885742187688,
+        "indexQueryMs": 0.00008137451171874588,
+        "indexBuildMs": 0.017699054687500215,
+        "indexTotalMs": 0.01778042919921896,
+        "scanChecks": 250,
+        "indexChecks": 10,
+        "matched": 8,
+        "correct": true,
+        "estIndexBytes": 4000,
+        "scanSamples": [
+          0.001248689453125007,
+          0.0013020556640624958,
+          0.0012833652343750002,
+          0.0012887885742187688,
+          0.0013034204101562419
+        ],
+        "indexSamples": [
+          0.00008298583984372998,
+          0.00007877050781249229,
+          0.00008137451171874588,
+          0.00011381323242187769,
+          0.00007856274414064224
+        ]
+      },
+      {
+        "size": 250,
+        "batch": 32,
+        "scanMs": 0.041072390625000565,
+        "indexQueryMs": 0.003137284179687505,
+        "indexBuildMs": 0.017699054687500215,
+        "indexTotalMs": 0.02083633886718772,
+        "scanChecks": 8000,
+        "indexChecks": 472,
+        "matched": 377,
+        "correct": true,
+        "estIndexBytes": 4000,
+        "scanSamples": [
+          0.04187031249999862,
+          0.04104249999999965,
+          0.044657609374999296,
+          0.03908285937500011,
+          0.041072390625000565
+        ],
+        "indexSamples": [
+          0.0030741816406250067,
+          0.003137284179687505,
+          0.0031656191406250755,
+          0.0030280966796875086,
+          0.003234286132812514
+        ]
+      },
+      {
+        "size": 250,
+        "batch": 256,
+        "scanMs": 0.343963500000001,
+        "indexQueryMs": 0.025071515625000096,
+        "indexBuildMs": 0.017699054687500215,
+        "indexTotalMs": 0.04277057031250031,
+        "scanChecks": 64000,
+        "indexChecks": 3929,
+        "matched": 3102,
+        "correct": true,
+        "estIndexBytes": 4000,
+        "scanSamples": [
+          0.3462007499999942,
+          0.343963500000001,
+          0.3276977500000129,
+          0.3195217499999927,
+          0.3651164999999992
+        ],
+        "indexSamples": [
+          0.025071515625000096,
+          0.02742121093749983,
+          0.02560857031250041,
+          0.024013132812499727,
+          0.024734218749999926
+        ]
+      },
+      {
+        "size": 1000,
+        "batch": 1,
+        "scanMs": 0.005125111328124987,
+        "indexQueryMs": 0.0002173327636718625,
+        "indexBuildMs": 0.09208437500000244,
+        "indexTotalMs": 0.0923017077636743,
+        "scanChecks": 1000,
+        "indexChecks": 37,
+        "matched": 31,
+        "correct": true,
+        "estIndexBytes": 16000,
+        "scanSamples": [
+          0.004046333984374928,
+          0.0053095283203125065,
+          0.007382129882812505,
+          0.005125111328124987,
+          0.005007776367187522
+        ],
+        "indexSamples": [
+          0.0001956574707031311,
+          0.0001958261718749965,
+          0.0002173327636718625,
+          0.0002566791992187345,
+          0.000218927001953112
+        ]
+      },
+      {
+        "size": 1000,
+        "batch": 32,
+        "scanMs": 0.1707201875000024,
+        "indexQueryMs": 0.009717431640624996,
+        "indexBuildMs": 0.09208437500000244,
+        "indexTotalMs": 0.10180180664062743,
+        "scanChecks": 32000,
+        "indexChecks": 1793,
+        "matched": 1464,
+        "correct": true,
+        "estIndexBytes": 16000,
+        "scanSamples": [
+          0.1733985312499975,
+          0.1707201875000024,
+          0.16985324999999918,
+          0.1565902187500008,
+          0.17533053124999753
+        ],
+        "indexSamples": [
+          0.009853433593750127,
+          0.009717431640624996,
+          0.009161144531250054,
+          0.00927733593750002,
+          0.010038185546874967
+        ]
+      },
+      {
+        "size": 1000,
+        "batch": 256,
+        "scanMs": 1.261502500000006,
+        "indexQueryMs": 0.07752506250000124,
+        "indexBuildMs": 0.09208437500000244,
+        "indexTotalMs": 0.16960943750000368,
+        "scanChecks": 256000,
+        "indexChecks": 14846,
+        "matched": 12047,
+        "correct": true,
+        "estIndexBytes": 16000,
+        "scanSamples": [
+          1.261502500000006,
+          1.2187784999999849,
+          1.3069510000000264,
+          1.220190500000001,
+          1.3044219999999882
+        ],
+        "indexSamples": [
+          0.07976871874999958,
+          0.0761592499999999,
+          0.07752506250000124,
+          0.0747455625000022,
+          0.07862231250000207
+        ]
+      },
+      {
+        "size": 5000,
+        "batch": 1,
+        "scanMs": 0.023641875000000034,
+        "indexQueryMs": 0.006776375976562443,
+        "indexBuildMs": 1.1262045000000285,
+        "indexTotalMs": 1.132980875976591,
+        "scanChecks": 5000,
+        "indexChecks": 177,
+        "matched": 157,
+        "correct": true,
+        "estIndexBytes": 80000,
+        "scanSamples": [
+          0.023641875000000034,
+          0.02312578906250007,
+          0.022762507812500665,
+          0.037251585937499776,
+          0.02462592968749977
+        ],
+        "indexSamples": [
+          0.003775654296874986,
+          0.015706589843749952,
+          0.003926006835937579,
+          0.006776375976562443,
+          0.01662732714843751
+        ]
+      },
+      {
+        "size": 5000,
+        "batch": 32,
+        "scanMs": 0.8033902499999783,
+        "indexQueryMs": 0.07521471875000074,
+        "indexBuildMs": 1.1262045000000285,
+        "indexTotalMs": 1.2014192187500292,
+        "scanChecks": 160000,
+        "indexChecks": 8339,
+        "matched": 7287,
+        "correct": true,
+        "estIndexBytes": 80000,
+        "scanSamples": [
+          0.8033902499999783,
+          0.757017999999988,
+          0.9770709999999951,
+          0.8509140000000173,
+          0.7846145000000035
+        ],
+        "indexSamples": [
+          0.07521471875000074,
+          0.07851779687499771,
+          0.08404578125000128,
+          0.07330514062499915,
+          0.07371151562499989
+        ]
+      },
+      {
+        "size": 5000,
+        "batch": 256,
+        "scanMs": 7.119780999999875,
+        "indexQueryMs": 0.6270382499999982,
+        "indexBuildMs": 1.1262045000000285,
+        "indexTotalMs": 1.7532427500000267,
+        "scanChecks": 1280000,
+        "indexChecks": 68601,
+        "matched": 59830,
+        "correct": true,
+        "estIndexBytes": 80000,
+        "scanSamples": [
+          7.125821000000087,
+          7.119780999999875,
+          7.000001999999995,
+          7.776716000000079,
+          6.788945000000012
+        ],
+        "indexSamples": [
+          0.6599199999999996,
+          0.6386807499999918,
+          0.5582674999999995,
+          0.6270382499999982,
+          0.6234777500000064
+        ]
+      },
+      {
+        "size": 20000,
+        "batch": 1,
+        "scanMs": 0.1059952812500029,
+        "indexQueryMs": 0.0059008437500001065,
+        "indexBuildMs": 4.785989999999856,
+        "indexTotalMs": 4.791890843749856,
+        "scanChecks": 20000,
+        "indexChecks": 716,
+        "matched": 613,
+        "correct": true,
+        "estIndexBytes": 320000,
+        "scanSamples": [
+          0.09305803125000267,
+          0.09296540625000205,
+          0.6588186562499985,
+          0.10715950000000163,
+          0.1059952812500029
+        ],
+        "indexSamples": [
+          0.006261894531250256,
+          0.0061520605468752265,
+          0.005769203124999844,
+          0.005722197265625173,
+          0.0059008437500001065
+        ]
+      },
+      {
+        "size": 20000,
+        "batch": 32,
+        "scanMs": 3.307493000000022,
+        "indexQueryMs": 0.2774549999999891,
+        "indexBuildMs": 4.785989999999856,
+        "indexTotalMs": 5.063444999999845,
+        "scanChecks": 640000,
+        "indexChecks": 33792,
+        "matched": 28931,
+        "correct": true,
+        "estIndexBytes": 320000,
+        "scanSamples": [
+          3.307493000000022,
+          3.285959000000048,
+          3.2948019999998905,
+          3.3235160000001542,
+          3.452238999999963
+        ],
+        "indexSamples": [
+          0.27983668749999424,
+          0.2877955000000014,
+          0.26946174999999073,
+          0.2693165000000022,
+          0.2774549999999891
+        ]
+      },
+      {
+        "size": 20000,
+        "batch": 256,
+        "scanMs": 29.601595999999972,
+        "indexQueryMs": 2.1982490000000325,
+        "indexBuildMs": 4.785989999999856,
+        "indexTotalMs": 6.984238999999889,
+        "scanChecks": 5120000,
+        "indexChecks": 277742,
+        "matched": 237645,
+        "correct": true,
+        "estIndexBytes": 320000,
+        "scanSamples": [
+          29.648825999999872,
+          29.282007999999905,
+          28.905481999999893,
+          29.946545000000015,
+          29.601595999999972
+        ],
+        "indexSamples": [
+          2.1982490000000325,
+          2.2343680000000177,
+          2.1684645000000273,
+          2.2610035000000153,
+          2.1391404999999395
+        ]
+      }
+    ],
+    "crossoverAtBatch256": 20,
+    "allCorrect": true,
+    "note": "All timings are measured in the current JS runtime. Index memory is a simple 16-byte/entry model, not heap telemetry. Index build time is included in total."
+  }
+}

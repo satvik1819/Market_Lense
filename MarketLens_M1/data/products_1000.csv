@@ -1,0 +1,1001 @@
+id,title,description,category,price,stock,version
+P00001,AeroBook 14,Lightweight 14-inch laptop with 16GB RAM and all-day battery for programming.,Laptops,54990,12,1
+P00002,CodePro 15,"15-inch developer laptop with 32GB memory, SSD storage and a fast processor.",Laptops,64990,7,1
+P00003,NovaLite 13,"Portable 13-inch laptop with 8GB memory, USB-C charging and a bright display.",Laptops,48990,18,1
+P00004,TitanBook 16,16-inch workstation laptop with a dedicated GPU and 1TB SSD.,Laptops,72900,0,1
+P00005,ZenCore 14,Slim 14-inch laptop with a fingerprint reader and 16GB RAM.,Laptops,59990,0,1
+P00006,CloudPad 14,Entry-level 14-inch laptop with SSD storage for students and online classes.,Laptops,42490,22,1
+P00007,WorkMate 15,15-inch business laptop with a backlit keyboard and long battery life.,Laptops,57990,4,1
+P00008,DevStation 16,16-inch programming laptop with 16GB memory and dual cooling fans.,Laptops,59500,2,1
+P00009,NoteAir 13,Compact 13-inch laptop with a light aluminium chassis.,Laptops,39990,0,1
+P00010,PixelBook 14,Premium 14-inch touchscreen laptop with a high resolution panel.,Laptops,67000,11,1
+P00011,PulseFit Band,Activity tracker with heart-rate monitoring and seven-day battery life.,Wearables,2999,50,1
+P00012,WaveSound ANC,Wireless over-ear headphones with active noise cancellation.,Audio,7499,13,1
+P00013,VoltCharge 65,Compact GaN 65W multi-port USB-C wall charger.,Accessories,2499,45,1
+P00014,UltraView 27,27-inch IPS monitor with 1440p resolution and adjustable stand.,Monitors,18999,9,1
+P00015,TypeFlow TKL,Tenkeyless mechanical keyboard with tactile switches.,Accessories,4999,17,1
+P00016,FocusCam 4K,Compact mirrorless camera with 4K recording and face autofocus.,Cameras,28999,5,1
+P00017,BoomBox Mini,Compact wireless speaker with Bluetooth 5.3 and 10-hour battery.,Audio,3499,24,1
+P00018,BoomBox Mini Plus,Compact wireless speaker with Bluetooth 5.3 and 10-hour battery.,Audio,3799,6,1
+P00019,DeskHub Pro,Eight-port USB-C desk hub with Ethernet and HDMI output.,Accessories,5799,0,1
+P00020,TrailCam 2,Weather-resistant action camera with electronic stabilization.,Cameras,11999,8,1
+P00021,Axiom Book 23,"Axiom Book 23 — SSD storage and efficient cooling for everyday productivity. Model P00021, 3-year warranty option.",Laptops,57750,0,1
+P00022,Vector Cam 48,"Vector Cam 48 — clear imaging and responsive controls for creators. Model P00022, 3-year warranty option.",Cameras,10780,32,1
+P00023,Nova Pulse 76,"Nova Pulse 76 — activity tracking and comfortable all-day wear. Model P00023, 2-year warranty option.",Wearables,5240,65,1
+P00024,Volt Screen 58,"Volt Screen 58 — sharp colors and low-glare viewing for work. Model P00024, 3-year warranty option.",Monitors,48050,45,1
+P00025,Nimbus Book 26,"Nimbus Book 26 — SSD storage and efficient cooling for everyday productivity. Model P00025, 4-year warranty option.",Laptops,96190,0,1
+P00026,Vector Studio 13,"Vector Studio 13 — SSD storage and efficient cooling for everyday productivity. Model P00026, 4-year warranty option.",Laptops,104770,20,1
+P00027,Axiom Panel 80,"Axiom Panel 80 — sharp colors and low-glare viewing for work. Model P00027, 1-year warranty option.",Monitors,37340,10,1
+P00028,Pixel Watch 85,"Pixel Watch 85 — activity tracking and comfortable all-day wear. Model P00028, 3-year warranty option.",Wearables,4850,0,1
+P00029,Nova Wave 76,"Nova Wave 76 — balanced audio and reliable wireless connectivity. Model P00029, 3-year warranty option.",Audio,9000,0,1
+P00030,Volt Air 77,"Volt Air 77 — SSD storage and efficient cooling for everyday productivity. Model P00030, 3-year warranty option.",Laptops,80200,29,1
+P00031,Aster Panel 94,"Aster Panel 94 — sharp colors and low-glare viewing for work. Model P00031, 1-year warranty option.",Monitors,25610,65,1
+P00032,Aster Vision 25,"Aster Vision 25 — sharp colors and low-glare viewing for work. Model P00032, 3-year warranty option.",Monitors,40800,32,1
+P00033,Axiom Wave 74,"Axiom Wave 74 — balanced audio and reliable wireless connectivity. Model P00033, 3-year warranty option.",Audio,9950,2,1
+P00034,Axiom Cam 63,"Axiom Cam 63 — clear imaging and responsive controls for creators. Model P00034, 3-year warranty option.",Cameras,77240,64,1
+P00035,Volt Vision 52,"Volt Vision 52 — sharp colors and low-glare viewing for work. Model P00035, 1-year warranty option.",Monitors,42100,32,1
+P00036,Aster Buds 79,"Aster Buds 79 — balanced audio and reliable wireless connectivity. Model P00036, 3-year warranty option.",Audio,14640,0,1
+P00037,Vector Studio 66,"Vector Studio 66 — SSD storage and efficient cooling for everyday productivity. Model P00037, 3-year warranty option.",Laptops,34260,29,1
+P00038,Volt Charge 29,"Volt Charge 29 — durable materials and compact desk-friendly design. Model P00038, 4-year warranty option.",Accessories,2970,44,1
+P00039,Zenith Watch 14,"Zenith Watch 14 — activity tracking and comfortable all-day wear. Model P00039, 3-year warranty option.",Wearables,6350,10,1
+P00040,Luma Book 87,"Luma Book 87 — SSD storage and efficient cooling for everyday productivity. Model P00040, 4-year warranty option.",Laptops,59080,0,1
+P00041,Nova Book 84,"Nova Book 84 — SSD storage and efficient cooling for everyday productivity. Model P00041, 3-year warranty option.",Laptops,84280,50,1
+P00042,Nova Beat 24,"Nova Beat 24 — balanced audio and reliable wireless connectivity. Model P00042, 3-year warranty option.",Audio,5920,34,1
+P00043,Aster Fit 16,"Aster Fit 16 — activity tracking and comfortable all-day wear. Model P00043, 1-year warranty option.",Wearables,2800,0,1
+P00044,Zenith Snap 82,"Zenith Snap 82 — clear imaging and responsive controls for creators. Model P00044, 2-year warranty option.",Cameras,12550,5,1
+P00045,Echo Air 43,"Echo Air 43 — SSD storage and efficient cooling for everyday productivity. Model P00045, 1-year warranty option.",Laptops,47350,34,1
+P00046,Flux Band 30,"Flux Band 30 — activity tracking and comfortable all-day wear. Model P00046, 3-year warranty option.",Wearables,13010,61,1
+P00047,Orbit View 49,"Orbit View 49 — sharp colors and low-glare viewing for work. Model P00047, 1-year warranty option.",Monitors,46660,49,1
+P00048,Volt Keys 64,"Volt Keys 64 — durable materials and compact desk-friendly design. Model P00048, 4-year warranty option.",Accessories,4080,64,1
+P00049,Echo Focus 75,"Echo Focus 75 — clear imaging and responsive controls for creators. Model P00049, 2-year warranty option.",Cameras,14480,28,1
+P00050,Zenith Pro 30,"Zenith Pro 30 — SSD storage and efficient cooling for everyday productivity. Model P00050, 4-year warranty option.",Laptops,81470,0,1
+P00051,Vector Book 95,"Vector Book 95 — SSD storage and efficient cooling for everyday productivity. Model P00051, 2-year warranty option.",Laptops,56390,17,1
+P00052,Nova Buds 86,"Nova Buds 86 — balanced audio and reliable wireless connectivity. Model P00052, 3-year warranty option.",Audio,8750,0,1
+P00053,Flux Snap 20,"Flux Snap 20 — clear imaging and responsive controls for creators. Model P00053, 2-year warranty option.",Cameras,68660,34,1
+P00054,Luma Fit 69,"Luma Fit 69 — activity tracking and comfortable all-day wear. Model P00054, 2-year warranty option.",Wearables,7130,15,1
+P00055,Volt Beat 26,"Volt Beat 26 — balanced audio and reliable wireless connectivity. Model P00055, 2-year warranty option.",Audio,16680,40,1
+P00056,Zenith Dock 88,"Zenith Dock 88 — durable materials and compact desk-friendly design. Model P00056, 4-year warranty option.",Accessories,11800,62,1
+P00057,Aster Focus 72,"Aster Focus 72 — clear imaging and responsive controls for creators. Model P00057, 3-year warranty option.",Cameras,41320,29,1
+P00058,Volt Pro 44,"Volt Pro 44 — SSD storage and efficient cooling for everyday productivity. Model P00058, 3-year warranty option.",Laptops,86730,23,1
+P00059,Volt Pulse 97,"Volt Pulse 97 — activity tracking and comfortable all-day wear. Model P00059, 3-year warranty option.",Wearables,3100,60,1
+P00060,Aster Pulse 37,"Aster Pulse 37 — activity tracking and comfortable all-day wear. Model P00060, 4-year warranty option.",Wearables,11670,49,1
+P00061,Aster Watch 25,"Aster Watch 25 — activity tracking and comfortable all-day wear. Model P00061, 4-year warranty option.",Wearables,17900,0,1
+P00062,Vector Snap 54,"Vector Snap 54 — clear imaging and responsive controls for creators. Model P00062, 1-year warranty option.",Cameras,85000,0,1
+P00063,Nova Pro 75,"Nova Pro 75 — SSD storage and efficient cooling for everyday productivity. Model P00063, 4-year warranty option.",Laptops,65340,14,1
+P00064,Axiom Beat 83,"Axiom Beat 83 — balanced audio and reliable wireless connectivity. Model P00064, 1-year warranty option.",Audio,9470,0,1
+P00065,Vector Sound 67,"Vector Sound 67 — balanced audio and reliable wireless connectivity. Model P00065, 2-year warranty option.",Audio,14890,0,1
+P00066,Axiom Focus 46,"Axiom Focus 46 — clear imaging and responsive controls for creators. Model P00066, 1-year warranty option.",Cameras,29150,9,1
+P00067,Zenith Beat 84,"Zenith Beat 84 — balanced audio and reliable wireless connectivity. Model P00067, 4-year warranty option.",Audio,5180,35,1
+P00068,Flux Keys 34,"Flux Keys 34 — durable materials and compact desk-friendly design. Model P00068, 3-year warranty option.",Accessories,7670,60,1
+P00069,Flux Sound 21,"Flux Sound 21 — balanced audio and reliable wireless connectivity. Model P00069, 2-year warranty option.",Audio,17970,63,1
+P00070,Nimbus Sound 84,"Nimbus Sound 84 — balanced audio and reliable wireless connectivity. Model P00070, 1-year warranty option.",Audio,10740,39,1
+P00071,Flux Cam 41,"Flux Cam 41 — clear imaging and responsive controls for creators. Model P00071, 2-year warranty option.",Cameras,15730,19,1
+P00072,Aster Keys 93,"Aster Keys 93 — durable materials and compact desk-friendly design. Model P00072, 4-year warranty option.",Accessories,5280,10,1
+P00073,Flux Air 39,"Flux Air 39 — SSD storage and efficient cooling for everyday productivity. Model P00073, 3-year warranty option.",Laptops,85540,0,1
+P00074,Aster Cam 24,"Aster Cam 24 — clear imaging and responsive controls for creators. Model P00074, 4-year warranty option.",Cameras,19480,0,1
+P00075,Luma Charge 61,"Luma Charge 61 — durable materials and compact desk-friendly design. Model P00075, 2-year warranty option.",Accessories,10310,24,1
+P00076,Flux Buds 57,"Flux Buds 57 — balanced audio and reliable wireless connectivity. Model P00076, 3-year warranty option.",Audio,11140,39,1
+P00077,Flux Pulse 62,"Flux Pulse 62 — activity tracking and comfortable all-day wear. Model P00077, 1-year warranty option.",Wearables,10900,35,1
+P00078,Luma Snap 44,"Luma Snap 44 — clear imaging and responsive controls for creators. Model P00078, 4-year warranty option.",Cameras,71220,19,1
+P00079,Orbit Pulse 52,"Orbit Pulse 52 — activity tracking and comfortable all-day wear. Model P00079, 3-year warranty option.",Wearables,21480,3,1
+P00080,Volt View 40,"Volt View 40 — sharp colors and low-glare viewing for work. Model P00080, 3-year warranty option.",Monitors,27610,60,1
+P00081,Aster Air 37,"Aster Air 37 — SSD storage and efficient cooling for everyday productivity. Model P00081, 3-year warranty option.",Laptops,100770,0,1
+P00082,Nimbus Pro 94,"Nimbus Pro 94 — SSD storage and efficient cooling for everyday productivity. Model P00082, 1-year warranty option.",Laptops,91900,27,1
+P00083,Nimbus Screen 26,"Nimbus Screen 26 — sharp colors and low-glare viewing for work. Model P00083, 2-year warranty option.",Monitors,33500,0,1
+P00084,Nova Watch 25,"Nova Watch 25 — activity tracking and comfortable all-day wear. Model P00084, 1-year warranty option.",Wearables,16060,60,1
+P00085,Volt Book 58,"Volt Book 58 — SSD storage and efficient cooling for everyday productivity. Model P00085, 4-year warranty option.",Laptops,35680,56,1
+P00086,Luma Hub 45,"Luma Hub 45 — durable materials and compact desk-friendly design. Model P00086, 4-year warranty option.",Accessories,3710,0,1
+P00087,Pixel Wave 61,"Pixel Wave 61 — balanced audio and reliable wireless connectivity. Model P00087, 3-year warranty option.",Audio,13070,49,1
+P00088,Nimbus Sound 58,"Nimbus Sound 58 — balanced audio and reliable wireless connectivity. Model P00088, 3-year warranty option.",Audio,14960,0,1
+P00089,Nova Hub 22,"Nova Hub 22 — durable materials and compact desk-friendly design. Model P00089, 2-year warranty option.",Accessories,10450,14,1
+P00090,Flux Keys 87,"Flux Keys 87 — durable materials and compact desk-friendly design. Model P00090, 3-year warranty option.",Accessories,6880,24,1
+P00091,Flux Wave 68,"Flux Wave 68 — balanced audio and reliable wireless connectivity. Model P00091, 3-year warranty option.",Audio,16570,7,1
+P00092,Echo View 53,"Echo View 53 — sharp colors and low-glare viewing for work. Model P00092, 2-year warranty option.",Monitors,18030,50,1
+P00093,Aster Watch 17,"Aster Watch 17 — activity tracking and comfortable all-day wear. Model P00093, 1-year warranty option.",Wearables,16670,19,1
+P00094,Pixel Beat 36,"Pixel Beat 36 — balanced audio and reliable wireless connectivity. Model P00094, 1-year warranty option.",Audio,4830,0,1
+P00095,Axiom Focus 81,"Axiom Focus 81 — clear imaging and responsive controls for creators. Model P00095, 4-year warranty option.",Cameras,20080,16,1
+P00096,Zenith Shot 84,"Zenith Shot 84 — clear imaging and responsive controls for creators. Model P00096, 4-year warranty option.",Cameras,70300,40,1
+P00097,Vector Studio 38,"Vector Studio 38 — SSD storage and efficient cooling for everyday productivity. Model P00097, 3-year warranty option.",Laptops,45980,0,1
+P00098,Axiom Hub 36,"Axiom Hub 36 — durable materials and compact desk-friendly design. Model P00098, 1-year warranty option.",Accessories,5540,59,1
+P00099,Luma Dock 55,"Luma Dock 55 — durable materials and compact desk-friendly design. Model P00099, 3-year warranty option.",Accessories,8720,13,1
+P00100,Echo View 85,"Echo View 85 — sharp colors and low-glare viewing for work. Model P00100, 3-year warranty option.",Monitors,22530,33,1
+P00101,Echo Beat 98,"Echo Beat 98 — balanced audio and reliable wireless connectivity. Model P00101, 1-year warranty option.",Audio,3580,38,1
+P00102,Nimbus Fit 99,"Nimbus Fit 99 — activity tracking and comfortable all-day wear. Model P00102, 3-year warranty option.",Wearables,21780,11,1
+P00103,Axiom Beat 96,"Axiom Beat 96 — balanced audio and reliable wireless connectivity. Model P00103, 4-year warranty option.",Audio,15350,55,1
+P00104,Volt Beat 82,"Volt Beat 82 — balanced audio and reliable wireless connectivity. Model P00104, 2-year warranty option.",Audio,17490,55,1
+P00105,Echo Pulse 73,"Echo Pulse 73 — activity tracking and comfortable all-day wear. Model P00105, 1-year warranty option.",Wearables,13760,58,1
+P00106,Orbit Wave 16,"Orbit Wave 16 — balanced audio and reliable wireless connectivity. Model P00106, 4-year warranty option.",Audio,5520,56,1
+P00107,Zenith Charge 65,"Zenith Charge 65 — durable materials and compact desk-friendly design. Model P00107, 2-year warranty option.",Accessories,2450,25,1
+P00108,Orbit Cam 95,"Orbit Cam 95 — clear imaging and responsive controls for creators. Model P00108, 1-year warranty option.",Cameras,31120,0,1
+P00109,Zenith Hub 80,"Zenith Hub 80 — durable materials and compact desk-friendly design. Model P00109, 3-year warranty option.",Accessories,4380,63,1
+P00110,Vector Charge 34,"Vector Charge 34 — durable materials and compact desk-friendly design. Model P00110, 4-year warranty option.",Accessories,1110,25,1
+P00111,Aster Focus 38,"Aster Focus 38 — clear imaging and responsive controls for creators. Model P00111, 1-year warranty option.",Cameras,83130,13,1
+P00112,Axiom View 72,"Axiom View 72 — sharp colors and low-glare viewing for work. Model P00112, 1-year warranty option.",Monitors,25560,13,1
+P00113,Zenith Fit 96,"Zenith Fit 96 — activity tracking and comfortable all-day wear. Model P00113, 3-year warranty option.",Wearables,12850,58,1
+P00114,Nimbus Sound 59,"Nimbus Sound 59 — balanced audio and reliable wireless connectivity. Model P00114, 2-year warranty option.",Audio,6150,7,1
+P00115,Aster Pro 44,"Aster Pro 44 — SSD storage and efficient cooling for everyday productivity. Model P00115, 4-year warranty option.",Laptops,43860,2,1
+P00116,Zenith Focus 81,"Zenith Focus 81 — clear imaging and responsive controls for creators. Model P00116, 2-year warranty option.",Cameras,17440,0,1
+P00117,Aster Panel 30,"Aster Panel 30 — sharp colors and low-glare viewing for work. Model P00117, 3-year warranty option.",Monitors,20290,47,1
+P00118,Luma Band 79,"Luma Band 79 — activity tracking and comfortable all-day wear. Model P00118, 2-year warranty option.",Wearables,13260,0,1
+P00119,Orbit Pro 48,"Orbit Pro 48 — SSD storage and efficient cooling for everyday productivity. Model P00119, 4-year warranty option.",Laptops,103590,37,1
+P00120,Vector Vision 75,"Vector Vision 75 — sharp colors and low-glare viewing for work. Model P00120, 1-year warranty option.",Monitors,24520,16,1
+P00121,Aster Panel 69,"Aster Panel 69 — sharp colors and low-glare viewing for work. Model P00121, 2-year warranty option.",Monitors,15240,0,1
+P00122,Nimbus Charge 79,"Nimbus Charge 79 — durable materials and compact desk-friendly design. Model P00122, 2-year warranty option.",Accessories,8750,59,1
+P00123,Nimbus Focus 83,"Nimbus Focus 83 — clear imaging and responsive controls for creators. Model P00123, 2-year warranty option.",Cameras,43460,2,1
+P00124,Volt Pulse 98,"Volt Pulse 98 — activity tracking and comfortable all-day wear. Model P00124, 2-year warranty option.",Wearables,18210,64,1
+P00125,Pixel Band 17,"Pixel Band 17 — activity tracking and comfortable all-day wear. Model P00125, 3-year warranty option.",Wearables,3800,57,1
+P00126,Aster Beat 85,"Aster Beat 85 — balanced audio and reliable wireless connectivity. Model P00126, 3-year warranty option.",Audio,3800,64,1
+P00127,Axiom Fit 19,"Axiom Fit 19 — activity tracking and comfortable all-day wear. Model P00127, 4-year warranty option.",Wearables,11430,57,1
+P00128,Axiom Charge 41,"Axiom Charge 41 — durable materials and compact desk-friendly design. Model P00128, 3-year warranty option.",Accessories,11870,23,1
+P00129,Nimbus Beat 37,"Nimbus Beat 37 — balanced audio and reliable wireless connectivity. Model P00129, 1-year warranty option.",Audio,17490,30,1
+P00130,Axiom Studio 73,"Axiom Studio 73 — SSD storage and efficient cooling for everyday productivity. Model P00130, 1-year warranty option.",Laptops,63700,34,1
+P00131,Luma Buds 23,"Luma Buds 23 — balanced audio and reliable wireless connectivity. Model P00131, 3-year warranty option.",Audio,12020,51,1
+P00132,Echo Cam 87,"Echo Cam 87 — clear imaging and responsive controls for creators. Model P00132, 2-year warranty option.",Cameras,30250,13,1
+P00133,Nimbus Pulse 42,"Nimbus Pulse 42 — activity tracking and comfortable all-day wear. Model P00133, 3-year warranty option.",Wearables,1890,3,1
+P00134,Zenith Panel 52,"Zenith Panel 52 — sharp colors and low-glare viewing for work. Model P00134, 1-year warranty option.",Monitors,22060,0,1
+P00135,Volt Wave 56,"Volt Wave 56 — balanced audio and reliable wireless connectivity. Model P00135, 1-year warranty option.",Audio,17790,38,1
+P00136,Echo Wave 46,"Echo Wave 46 — balanced audio and reliable wireless connectivity. Model P00136, 4-year warranty option.",Audio,15410,44,1
+P00137,Orbit Hub 84,"Orbit Hub 84 — durable materials and compact desk-friendly design. Model P00137, 3-year warranty option.",Accessories,2980,46,1
+P00138,Flux Studio 78,"Flux Studio 78 — SSD storage and efficient cooling for everyday productivity. Model P00138, 4-year warranty option.",Laptops,80110,46,1
+P00139,Nimbus Dock 95,"Nimbus Dock 95 — durable materials and compact desk-friendly design. Model P00139, 4-year warranty option.",Accessories,5780,17,1
+P00140,Zenith Studio 40,"Zenith Studio 40 — SSD storage and efficient cooling for everyday productivity. Model P00140, 1-year warranty option.",Laptops,89890,0,1
+P00141,Flux Keys 54,"Flux Keys 54 — durable materials and compact desk-friendly design. Model P00141, 1-year warranty option.",Accessories,9060,42,1
+P00142,Vector Panel 68,"Vector Panel 68 — sharp colors and low-glare viewing for work. Model P00142, 1-year warranty option.",Monitors,42820,48,1
+P00143,Nova Sound 90,"Nova Sound 90 — balanced audio and reliable wireless connectivity. Model P00143, 4-year warranty option.",Audio,4240,10,1
+P00144,Vector Sound 86,"Vector Sound 86 — balanced audio and reliable wireless connectivity. Model P00144, 2-year warranty option.",Audio,13400,56,1
+P00145,Pixel Watch 79,"Pixel Watch 79 — activity tracking and comfortable all-day wear. Model P00145, 3-year warranty option.",Wearables,9890,0,1
+P00146,Pixel Buds 41,"Pixel Buds 41 — balanced audio and reliable wireless connectivity. Model P00146, 4-year warranty option.",Audio,7260,17,1
+P00147,Luma Wave 51,"Luma Wave 51 — balanced audio and reliable wireless connectivity. Model P00147, 2-year warranty option.",Audio,13780,0,1
+P00148,Nova Cam 81,"Nova Cam 81 — clear imaging and responsive controls for creators. Model P00148, 1-year warranty option.",Cameras,73690,50,1
+P00149,Flux Beat 59,"Flux Beat 59 — balanced audio and reliable wireless connectivity. Model P00149, 3-year warranty option.",Audio,1470,8,1
+P00150,Flux Book 87,"Flux Book 87 — SSD storage and efficient cooling for everyday productivity. Model P00150, 3-year warranty option.",Laptops,74040,47,1
+P00151,Vector Watch 24,"Vector Watch 24 — activity tracking and comfortable all-day wear. Model P00151, 2-year warranty option.",Wearables,3380,65,1
+P00152,Luma Pulse 91,"Luma Pulse 91 — activity tracking and comfortable all-day wear. Model P00152, 2-year warranty option.",Wearables,5910,59,1
+P00153,Vector Book 50,"Vector Book 50 — SSD storage and efficient cooling for everyday productivity. Model P00153, 2-year warranty option.",Laptops,84880,39,1
+P00154,Zenith Snap 96,"Zenith Snap 96 — clear imaging and responsive controls for creators. Model P00154, 4-year warranty option.",Cameras,63170,28,1
+P00155,Nova Air 12,"Nova Air 12 — SSD storage and efficient cooling for everyday productivity. Model P00155, 1-year warranty option.",Laptops,61540,0,1
+P00156,Zenith Snap 84,"Zenith Snap 84 — clear imaging and responsive controls for creators. Model P00156, 3-year warranty option.",Cameras,53920,27,1
+P00157,Aster Buds 96,"Aster Buds 96 — balanced audio and reliable wireless connectivity. Model P00157, 3-year warranty option.",Audio,2000,39,1
+P00158,Nimbus Cam 18,"Nimbus Cam 18 — clear imaging and responsive controls for creators. Model P00158, 2-year warranty option.",Cameras,63010,33,1
+P00159,Zenith Hub 29,"Zenith Hub 29 — durable materials and compact desk-friendly design. Model P00159, 3-year warranty option.",Accessories,4920,34,1
+P00160,Nimbus Focus 76,"Nimbus Focus 76 — clear imaging and responsive controls for creators. Model P00160, 2-year warranty option.",Cameras,52620,0,1
+P00161,Orbit Hub 77,"Orbit Hub 77 — durable materials and compact desk-friendly design. Model P00161, 1-year warranty option.",Accessories,5160,11,1
+P00162,Echo Snap 49,"Echo Snap 49 — clear imaging and responsive controls for creators. Model P00162, 3-year warranty option.",Cameras,78000,14,1
+P00163,Luma Pro 65,"Luma Pro 65 — SSD storage and efficient cooling for everyday productivity. Model P00163, 4-year warranty option.",Laptops,73710,0,1
+P00164,Axiom Hub 27,"Axiom Hub 27 — durable materials and compact desk-friendly design. Model P00164, 3-year warranty option.",Accessories,1950,53,1
+P00165,Axiom Buds 64,"Axiom Buds 64 — balanced audio and reliable wireless connectivity. Model P00165, 2-year warranty option.",Audio,9930,39,1
+P00166,Zenith Wave 66,"Zenith Wave 66 — balanced audio and reliable wireless connectivity. Model P00166, 3-year warranty option.",Audio,1810,62,1
+P00167,Flux Buds 30,"Flux Buds 30 — balanced audio and reliable wireless connectivity. Model P00167, 1-year warranty option.",Audio,11360,2,1
+P00168,Nova Keys 88,"Nova Keys 88 — durable materials and compact desk-friendly design. Model P00168, 3-year warranty option.",Accessories,5460,27,1
+P00169,Aster View 33,"Aster View 33 — sharp colors and low-glare viewing for work. Model P00169, 1-year warranty option.",Monitors,31090,65,1
+P00170,Vector Pulse 59,"Vector Pulse 59 — activity tracking and comfortable all-day wear. Model P00170, 1-year warranty option.",Wearables,1530,50,1
+P00171,Luma Fit 53,"Luma Fit 53 — activity tracking and comfortable all-day wear. Model P00171, 2-year warranty option.",Wearables,16880,33,1
+P00172,Pixel Hub 77,"Pixel Hub 77 — durable materials and compact desk-friendly design. Model P00172, 1-year warranty option.",Accessories,5070,15,1
+P00173,Zenith Band 65,"Zenith Band 65 — activity tracking and comfortable all-day wear. Model P00173, 4-year warranty option.",Wearables,9640,14,1
+P00174,Aster Vision 83,"Aster Vision 83 — sharp colors and low-glare viewing for work. Model P00174, 4-year warranty option.",Monitors,17210,64,1
+P00175,Pixel Hub 52,"Pixel Hub 52 — durable materials and compact desk-friendly design. Model P00175, 3-year warranty option.",Accessories,4550,2,1
+P00176,Luma Shot 51,"Luma Shot 51 — clear imaging and responsive controls for creators. Model P00176, 4-year warranty option.",Cameras,80570,23,1
+P00177,Nimbus Shot 58,"Nimbus Shot 58 — clear imaging and responsive controls for creators. Model P00177, 1-year warranty option.",Cameras,50970,2,1
+P00178,Volt Keys 58,"Volt Keys 58 — durable materials and compact desk-friendly design. Model P00178, 3-year warranty option.",Accessories,3350,51,1
+P00179,Echo Air 34,"Echo Air 34 — SSD storage and efficient cooling for everyday productivity. Model P00179, 4-year warranty option.",Laptops,78190,0,1
+P00180,Volt Focus 39,"Volt Focus 39 — clear imaging and responsive controls for creators. Model P00180, 2-year warranty option.",Cameras,39650,47,1
+P00181,Echo Snap 99,"Echo Snap 99 — clear imaging and responsive controls for creators. Model P00181, 1-year warranty option.",Cameras,27060,16,1
+P00182,Orbit Cam 12,"Orbit Cam 12 — clear imaging and responsive controls for creators. Model P00182, 4-year warranty option.",Cameras,16710,44,1
+P00183,Nimbus Screen 17,"Nimbus Screen 17 — sharp colors and low-glare viewing for work. Model P00183, 1-year warranty option.",Monitors,42030,22,1
+P00184,Flux Wave 46,"Flux Wave 46 — balanced audio and reliable wireless connectivity. Model P00184, 3-year warranty option.",Audio,11200,45,1
+P00185,Flux Book 79,"Flux Book 79 — SSD storage and efficient cooling for everyday productivity. Model P00185, 2-year warranty option.",Laptops,74080,50,1
+P00186,Nova Vision 34,"Nova Vision 34 — sharp colors and low-glare viewing for work. Model P00186, 1-year warranty option.",Monitors,20040,47,1
+P00187,Volt Sound 40,"Volt Sound 40 — balanced audio and reliable wireless connectivity. Model P00187, 4-year warranty option.",Audio,12750,15,1
+P00188,Zenith Wave 57,"Zenith Wave 57 — balanced audio and reliable wireless connectivity. Model P00188, 2-year warranty option.",Audio,12930,63,1
+P00189,Aster Book 63,"Aster Book 63 — SSD storage and efficient cooling for everyday productivity. Model P00189, 3-year warranty option.",Laptops,47880,16,1
+P00190,Orbit Band 26,"Orbit Band 26 — activity tracking and comfortable all-day wear. Model P00190, 3-year warranty option.",Wearables,18170,61,1
+P00191,Orbit Focus 13,"Orbit Focus 13 — clear imaging and responsive controls for creators. Model P00191, 3-year warranty option.",Cameras,79330,44,1
+P00192,Volt Pro 48,"Volt Pro 48 — SSD storage and efficient cooling for everyday productivity. Model P00192, 4-year warranty option.",Laptops,64710,17,1
+P00193,Volt Air 54,"Volt Air 54 — SSD storage and efficient cooling for everyday productivity. Model P00193, 2-year warranty option.",Laptops,81370,25,1
+P00194,Pixel Focus 49,"Pixel Focus 49 — clear imaging and responsive controls for creators. Model P00194, 3-year warranty option.",Cameras,59120,3,1
+P00195,Luma Hub 80,"Luma Hub 80 — durable materials and compact desk-friendly design. Model P00195, 2-year warranty option.",Accessories,9650,45,1
+P00196,Axiom View 36,"Axiom View 36 — sharp colors and low-glare viewing for work. Model P00196, 3-year warranty option.",Monitors,11950,27,1
+P00197,Echo Panel 29,"Echo Panel 29 — sharp colors and low-glare viewing for work. Model P00197, 3-year warranty option.",Monitors,33840,32,1
+P00198,Nimbus Snap 57,"Nimbus Snap 57 — clear imaging and responsive controls for creators. Model P00198, 2-year warranty option.",Cameras,25800,8,1
+P00199,Luma Focus 48,"Luma Focus 48 — clear imaging and responsive controls for creators. Model P00199, 2-year warranty option.",Cameras,28260,25,1
+P00200,Zenith Watch 40,"Zenith Watch 40 — activity tracking and comfortable all-day wear. Model P00200, 4-year warranty option.",Wearables,3760,27,1
+P00201,Axiom Watch 14,"Axiom Watch 14 — activity tracking and comfortable all-day wear. Model P00201, 3-year warranty option.",Wearables,21350,1,1
+P00202,Echo Snap 96,"Echo Snap 96 — clear imaging and responsive controls for creators. Model P00202, 1-year warranty option.",Cameras,28760,41,1
+P00203,Orbit Beat 41,"Orbit Beat 41 — balanced audio and reliable wireless connectivity. Model P00203, 1-year warranty option.",Audio,12540,65,1
+P00204,Flux Band 50,"Flux Band 50 — activity tracking and comfortable all-day wear. Model P00204, 3-year warranty option.",Wearables,20370,63,1
+P00205,Pixel Air 29,"Pixel Air 29 — SSD storage and efficient cooling for everyday productivity. Model P00205, 4-year warranty option.",Laptops,55450,2,1
+P00206,Nova Cam 38,"Nova Cam 38 — clear imaging and responsive controls for creators. Model P00206, 4-year warranty option.",Cameras,45790,48,1
+P00207,Volt Watch 65,"Volt Watch 65 — activity tracking and comfortable all-day wear. Model P00207, 1-year warranty option.",Wearables,15070,17,1
+P00208,Orbit Pro 12,"Orbit Pro 12 — SSD storage and efficient cooling for everyday productivity. Model P00208, 1-year warranty option.",Laptops,80350,41,1
+P00209,Volt Charge 51,"Volt Charge 51 — durable materials and compact desk-friendly design. Model P00209, 3-year warranty option.",Accessories,11740,29,1
+P00210,Flux Cam 31,"Flux Cam 31 — clear imaging and responsive controls for creators. Model P00210, 4-year warranty option.",Cameras,57190,50,1
+P00211,Nimbus Dock 51,"Nimbus Dock 51 — durable materials and compact desk-friendly design. Model P00211, 1-year warranty option.",Accessories,4870,62,1
+P00212,Zenith Sound 72,"Zenith Sound 72 — balanced audio and reliable wireless connectivity. Model P00212, 1-year warranty option.",Audio,5350,0,1
+P00213,Nova Shot 34,"Nova Shot 34 — clear imaging and responsive controls for creators. Model P00213, 2-year warranty option.",Cameras,79640,54,1
+P00214,Echo Snap 47,"Echo Snap 47 — clear imaging and responsive controls for creators. Model P00214, 2-year warranty option.",Cameras,36110,55,1
+P00215,Aster Shot 84,"Aster Shot 84 — clear imaging and responsive controls for creators. Model P00215, 3-year warranty option.",Cameras,40010,35,1
+P00216,Pixel Vision 96,"Pixel Vision 96 — sharp colors and low-glare viewing for work. Model P00216, 2-year warranty option.",Monitors,22270,38,1
+P00217,Vector Hub 72,"Vector Hub 72 — durable materials and compact desk-friendly design. Model P00217, 2-year warranty option.",Accessories,3800,0,1
+P00218,Nimbus Sound 24,"Nimbus Sound 24 — balanced audio and reliable wireless connectivity. Model P00218, 3-year warranty option.",Audio,10800,9,1
+P00219,Pixel Snap 78,"Pixel Snap 78 — clear imaging and responsive controls for creators. Model P00219, 3-year warranty option.",Cameras,36190,48,1
+P00220,Orbit Buds 62,"Orbit Buds 62 — balanced audio and reliable wireless connectivity. Model P00220, 2-year warranty option.",Audio,13740,48,1
+P00221,Axiom Fit 24,"Axiom Fit 24 — activity tracking and comfortable all-day wear. Model P00221, 3-year warranty option.",Wearables,12100,62,1
+P00222,Axiom Snap 64,"Axiom Snap 64 — clear imaging and responsive controls for creators. Model P00222, 4-year warranty option.",Cameras,88840,63,1
+P00223,Flux Snap 15,"Flux Snap 15 — clear imaging and responsive controls for creators. Model P00223, 3-year warranty option.",Cameras,85740,12,1
+P00224,Nova View 10,"Nova View 10 — sharp colors and low-glare viewing for work. Model P00224, 1-year warranty option.",Monitors,9540,2,1
+P00225,Flux Hub 73,"Flux Hub 73 — durable materials and compact desk-friendly design. Model P00225, 4-year warranty option.",Accessories,9940,0,1
+P00226,Volt Snap 62,"Volt Snap 62 — clear imaging and responsive controls for creators. Model P00226, 1-year warranty option.",Cameras,31860,6,1
+P00227,Flux Screen 72,"Flux Screen 72 — sharp colors and low-glare viewing for work. Model P00227, 3-year warranty option.",Monitors,12190,36,1
+P00228,Nova Pulse 89,"Nova Pulse 89 — activity tracking and comfortable all-day wear. Model P00228, 3-year warranty option.",Wearables,10300,37,1
+P00229,Flux Pulse 44,"Flux Pulse 44 — activity tracking and comfortable all-day wear. Model P00229, 2-year warranty option.",Wearables,3780,6,1
+P00230,Nova Pro 20,"Nova Pro 20 — SSD storage and efficient cooling for everyday productivity. Model P00230, 3-year warranty option.",Laptops,83050,32,1
+P00231,Nimbus Air 54,"Nimbus Air 54 — SSD storage and efficient cooling for everyday productivity. Model P00231, 4-year warranty option.",Laptops,51210,38,1
+P00232,Echo Buds 23,"Echo Buds 23 — balanced audio and reliable wireless connectivity. Model P00232, 4-year warranty option.",Audio,4560,31,1
+P00233,Nova Watch 60,"Nova Watch 60 — activity tracking and comfortable all-day wear. Model P00233, 3-year warranty option.",Wearables,17390,13,1
+P00234,Volt Studio 71,"Volt Studio 71 — SSD storage and efficient cooling for everyday productivity. Model P00234, 2-year warranty option.",Laptops,101110,20,1
+P00235,Flux Charge 47,"Flux Charge 47 — durable materials and compact desk-friendly design. Model P00235, 4-year warranty option.",Accessories,4670,8,1
+P00236,Echo Beat 48,"Echo Beat 48 — balanced audio and reliable wireless connectivity. Model P00236, 3-year warranty option.",Audio,13090,53,1
+P00237,Aster Shot 12,"Aster Shot 12 — clear imaging and responsive controls for creators. Model P00237, 4-year warranty option.",Cameras,43150,36,1
+P00238,Pixel Keys 27,"Pixel Keys 27 — durable materials and compact desk-friendly design. Model P00238, 1-year warranty option.",Accessories,8130,37,1
+P00239,Aster Hub 16,"Aster Hub 16 — durable materials and compact desk-friendly design. Model P00239, 3-year warranty option.",Accessories,9000,51,1
+P00240,Axiom Dock 86,"Axiom Dock 86 — durable materials and compact desk-friendly design. Model P00240, 2-year warranty option.",Accessories,8290,54,1
+P00241,Volt Air 99,"Volt Air 99 — SSD storage and efficient cooling for everyday productivity. Model P00241, 2-year warranty option.",Laptops,36750,47,1
+P00242,Echo Studio 58,"Echo Studio 58 — SSD storage and efficient cooling for everyday productivity. Model P00242, 3-year warranty option.",Laptops,46650,23,1
+P00243,Flux Shot 85,"Flux Shot 85 — clear imaging and responsive controls for creators. Model P00243, 1-year warranty option.",Cameras,28590,36,1
+P00244,Aster Snap 48,"Aster Snap 48 — clear imaging and responsive controls for creators. Model P00244, 1-year warranty option.",Cameras,24980,55,1
+P00245,Nimbus Sound 59,"Nimbus Sound 59 — balanced audio and reliable wireless connectivity. Model P00245, 1-year warranty option.",Audio,10660,0,1
+P00246,Zenith Panel 26,"Zenith Panel 26 — sharp colors and low-glare viewing for work. Model P00246, 1-year warranty option.",Monitors,38790,10,1
+P00247,Vector Sound 69,"Vector Sound 69 — balanced audio and reliable wireless connectivity. Model P00247, 3-year warranty option.",Audio,9270,51,1
+P00248,Echo View 36,"Echo View 36 — sharp colors and low-glare viewing for work. Model P00248, 4-year warranty option.",Monitors,28250,11,1
+P00249,Vector Beat 97,"Vector Beat 97 — balanced audio and reliable wireless connectivity. Model P00249, 3-year warranty option.",Audio,16680,40,1
+P00250,Echo Beat 24,"Echo Beat 24 — balanced audio and reliable wireless connectivity. Model P00250, 3-year warranty option.",Audio,13940,47,1
+P00251,Nimbus Cam 76,"Nimbus Cam 76 — clear imaging and responsive controls for creators. Model P00251, 3-year warranty option.",Cameras,15350,14,1
+P00252,Volt Sound 15,"Volt Sound 15 — balanced audio and reliable wireless connectivity. Model P00252, 3-year warranty option.",Audio,9000,61,1
+P00253,Luma Studio 59,"Luma Studio 59 — SSD storage and efficient cooling for everyday productivity. Model P00253, 3-year warranty option.",Laptops,82580,42,1
+P00254,Aster Air 68,"Aster Air 68 — SSD storage and efficient cooling for everyday productivity. Model P00254, 4-year warranty option.",Laptops,63810,15,1
+P00255,Flux Sound 75,"Flux Sound 75 — balanced audio and reliable wireless connectivity. Model P00255, 2-year warranty option.",Audio,4430,0,1
+P00256,Luma Pulse 16,"Luma Pulse 16 — activity tracking and comfortable all-day wear. Model P00256, 4-year warranty option.",Wearables,5760,42,1
+P00257,Flux Beat 12,"Flux Beat 12 — balanced audio and reliable wireless connectivity. Model P00257, 4-year warranty option.",Audio,2740,8,1
+P00258,Aster Air 56,"Aster Air 56 — SSD storage and efficient cooling for everyday productivity. Model P00258, 2-year warranty option.",Laptops,62170,33,1
+P00259,Flux Screen 60,"Flux Screen 60 — sharp colors and low-glare viewing for work. Model P00259, 1-year warranty option.",Monitors,33150,0,1
+P00260,Axiom Cam 52,"Axiom Cam 52 — clear imaging and responsive controls for creators. Model P00260, 2-year warranty option.",Cameras,64050,50,1
+P00261,Flux Screen 55,"Flux Screen 55 — sharp colors and low-glare viewing for work. Model P00261, 4-year warranty option.",Monitors,33500,18,1
+P00262,Zenith View 66,"Zenith View 66 — sharp colors and low-glare viewing for work. Model P00262, 3-year warranty option.",Monitors,20940,0,1
+P00263,Volt Shot 19,"Volt Shot 19 — clear imaging and responsive controls for creators. Model P00263, 1-year warranty option.",Cameras,37380,28,1
+P00264,Orbit Panel 83,"Orbit Panel 83 — sharp colors and low-glare viewing for work. Model P00264, 3-year warranty option.",Monitors,25940,2,1
+P00265,Zenith Hub 73,"Zenith Hub 73 — durable materials and compact desk-friendly design. Model P00265, 3-year warranty option.",Accessories,5080,46,1
+P00266,Zenith Hub 38,"Zenith Hub 38 — durable materials and compact desk-friendly design. Model P00266, 4-year warranty option.",Accessories,9200,0,1
+P00267,Luma Fit 66,"Luma Fit 66 — activity tracking and comfortable all-day wear. Model P00267, 4-year warranty option.",Wearables,5910,24,1
+P00268,Axiom Book 80,"Axiom Book 80 — SSD storage and efficient cooling for everyday productivity. Model P00268, 1-year warranty option.",Laptops,100360,0,1
+P00269,Orbit Pro 97,"Orbit Pro 97 — SSD storage and efficient cooling for everyday productivity. Model P00269, 2-year warranty option.",Laptops,53210,0,1
+P00270,Aster Snap 78,"Aster Snap 78 — clear imaging and responsive controls for creators. Model P00270, 1-year warranty option.",Cameras,22010,20,1
+P00271,Nova Air 18,"Nova Air 18 — SSD storage and efficient cooling for everyday productivity. Model P00271, 4-year warranty option.",Laptops,70340,0,1
+P00272,Zenith Sound 30,"Zenith Sound 30 — balanced audio and reliable wireless connectivity. Model P00272, 1-year warranty option.",Audio,4120,39,1
+P00273,Orbit Watch 66,"Orbit Watch 66 — activity tracking and comfortable all-day wear. Model P00273, 4-year warranty option.",Wearables,3140,26,1
+P00274,Volt Band 79,"Volt Band 79 — activity tracking and comfortable all-day wear. Model P00274, 1-year warranty option.",Wearables,14390,8,1
+P00275,Luma Watch 59,"Luma Watch 59 — activity tracking and comfortable all-day wear. Model P00275, 4-year warranty option.",Wearables,17120,0,1
+P00276,Flux Snap 43,"Flux Snap 43 — clear imaging and responsive controls for creators. Model P00276, 2-year warranty option.",Cameras,17600,63,1
+P00277,Volt Charge 34,"Volt Charge 34 — durable materials and compact desk-friendly design. Model P00277, 3-year warranty option.",Accessories,4500,50,1
+P00278,Pixel Shot 94,"Pixel Shot 94 — clear imaging and responsive controls for creators. Model P00278, 4-year warranty option.",Cameras,16900,64,1
+P00279,Echo Cam 82,"Echo Cam 82 — clear imaging and responsive controls for creators. Model P00279, 3-year warranty option.",Cameras,47860,34,1
+P00280,Nova Wave 87,"Nova Wave 87 — balanced audio and reliable wireless connectivity. Model P00280, 2-year warranty option.",Audio,11990,56,1
+P00281,Volt Focus 59,"Volt Focus 59 — clear imaging and responsive controls for creators. Model P00281, 2-year warranty option.",Cameras,21430,13,1
+P00282,Pixel Wave 73,"Pixel Wave 73 — balanced audio and reliable wireless connectivity. Model P00282, 4-year warranty option.",Audio,8910,17,1
+P00283,Axiom Beat 12,"Axiom Beat 12 — balanced audio and reliable wireless connectivity. Model P00283, 2-year warranty option.",Audio,6270,51,1
+P00284,Zenith Vision 46,"Zenith Vision 46 — sharp colors and low-glare viewing for work. Model P00284, 4-year warranty option.",Monitors,30880,36,1
+P00285,Axiom Charge 39,"Axiom Charge 39 — durable materials and compact desk-friendly design. Model P00285, 2-year warranty option.",Accessories,1890,61,1
+P00286,Volt Cam 13,"Volt Cam 13 — clear imaging and responsive controls for creators. Model P00286, 2-year warranty option.",Cameras,67820,51,1
+P00287,Echo Snap 28,"Echo Snap 28 — clear imaging and responsive controls for creators. Model P00287, 2-year warranty option.",Cameras,77350,59,1
+P00288,Echo Focus 20,"Echo Focus 20 — clear imaging and responsive controls for creators. Model P00288, 3-year warranty option.",Cameras,64570,0,1
+P00289,Luma Charge 34,"Luma Charge 34 — durable materials and compact desk-friendly design. Model P00289, 4-year warranty option.",Accessories,8550,61,1
+P00290,Flux View 21,"Flux View 21 — sharp colors and low-glare viewing for work. Model P00290, 2-year warranty option.",Monitors,28350,6,1
+P00291,Nimbus Pulse 85,"Nimbus Pulse 85 — activity tracking and comfortable all-day wear. Model P00291, 4-year warranty option.",Wearables,9470,5,1
+P00292,Axiom Fit 67,"Axiom Fit 67 — activity tracking and comfortable all-day wear. Model P00292, 3-year warranty option.",Wearables,18170,46,1
+P00293,Axiom Beat 87,"Axiom Beat 87 — balanced audio and reliable wireless connectivity. Model P00293, 4-year warranty option.",Audio,11080,35,1
+P00294,Nova Air 39,"Nova Air 39 — SSD storage and efficient cooling for everyday productivity. Model P00294, 1-year warranty option.",Laptops,50560,54,1
+P00295,Nimbus Hub 81,"Nimbus Hub 81 — durable materials and compact desk-friendly design. Model P00295, 3-year warranty option.",Accessories,7080,0,1
+P00296,Axiom Shot 53,"Axiom Shot 53 — clear imaging and responsive controls for creators. Model P00296, 2-year warranty option.",Cameras,76440,0,1
+P00297,Aster Wave 31,"Aster Wave 31 — balanced audio and reliable wireless connectivity. Model P00297, 3-year warranty option.",Audio,4780,0,1
+P00298,Flux Panel 43,"Flux Panel 43 — sharp colors and low-glare viewing for work. Model P00298, 2-year warranty option.",Monitors,31820,43,1
+P00299,Zenith Band 26,"Zenith Band 26 — activity tracking and comfortable all-day wear. Model P00299, 3-year warranty option.",Wearables,2380,21,1
+P00300,Nova Snap 70,"Nova Snap 70 — clear imaging and responsive controls for creators. Model P00300, 1-year warranty option.",Cameras,47860,37,1
+P00301,Volt Snap 39,"Volt Snap 39 — clear imaging and responsive controls for creators. Model P00301, 4-year warranty option.",Cameras,40790,57,1
+P00302,Aster Studio 94,"Aster Studio 94 — SSD storage and efficient cooling for everyday productivity. Model P00302, 2-year warranty option.",Laptops,87740,51,1
+P00303,Nimbus Buds 65,"Nimbus Buds 65 — balanced audio and reliable wireless connectivity. Model P00303, 4-year warranty option.",Audio,8540,0,1
+P00304,Zenith Buds 37,"Zenith Buds 37 — balanced audio and reliable wireless connectivity. Model P00304, 3-year warranty option.",Audio,2550,0,1
+P00305,Volt Shot 57,"Volt Shot 57 — clear imaging and responsive controls for creators. Model P00305, 3-year warranty option.",Cameras,81210,0,1
+P00306,Luma Keys 72,"Luma Keys 72 — durable materials and compact desk-friendly design. Model P00306, 1-year warranty option.",Accessories,11060,55,1
+P00307,Pixel Keys 47,"Pixel Keys 47 — durable materials and compact desk-friendly design. Model P00307, 2-year warranty option.",Accessories,4140,46,1
+P00308,Nimbus Focus 59,"Nimbus Focus 59 — clear imaging and responsive controls for creators. Model P00308, 3-year warranty option.",Cameras,22580,0,1
+P00309,Zenith Snap 30,"Zenith Snap 30 — clear imaging and responsive controls for creators. Model P00309, 1-year warranty option.",Cameras,30710,5,1
+P00310,Flux Keys 40,"Flux Keys 40 — durable materials and compact desk-friendly design. Model P00310, 2-year warranty option.",Accessories,6010,3,1
+P00311,Pixel Snap 84,"Pixel Snap 84 — clear imaging and responsive controls for creators. Model P00311, 1-year warranty option.",Cameras,28060,22,1
+P00312,Luma Cam 35,"Luma Cam 35 — clear imaging and responsive controls for creators. Model P00312, 3-year warranty option.",Cameras,78580,41,1
+P00313,Nova Vision 60,"Nova Vision 60 — sharp colors and low-glare viewing for work. Model P00313, 1-year warranty option.",Monitors,13530,0,1
+P00314,Volt Vision 73,"Volt Vision 73 — sharp colors and low-glare viewing for work. Model P00314, 2-year warranty option.",Monitors,41660,24,1
+P00315,Nova Watch 52,"Nova Watch 52 — activity tracking and comfortable all-day wear. Model P00315, 3-year warranty option.",Wearables,8730,8,1
+P00316,Zenith Dock 42,"Zenith Dock 42 — durable materials and compact desk-friendly design. Model P00316, 3-year warranty option.",Accessories,1020,52,1
+P00317,Volt Studio 79,"Volt Studio 79 — SSD storage and efficient cooling for everyday productivity. Model P00317, 1-year warranty option.",Laptops,84930,36,1
+P00318,Flux Screen 59,"Flux Screen 59 — sharp colors and low-glare viewing for work. Model P00318, 1-year warranty option.",Monitors,41300,39,1
+P00319,Orbit Pulse 95,"Orbit Pulse 95 — activity tracking and comfortable all-day wear. Model P00319, 1-year warranty option.",Wearables,16840,0,1
+P00320,Nimbus Snap 75,"Nimbus Snap 75 — clear imaging and responsive controls for creators. Model P00320, 4-year warranty option.",Cameras,30390,9,1
+P00321,Pixel Charge 81,"Pixel Charge 81 — durable materials and compact desk-friendly design. Model P00321, 1-year warranty option.",Accessories,8090,36,1
+P00322,Nimbus Pulse 12,"Nimbus Pulse 12 — activity tracking and comfortable all-day wear. Model P00322, 1-year warranty option.",Wearables,17670,40,1
+P00323,Pixel Vision 38,"Pixel Vision 38 — sharp colors and low-glare viewing for work. Model P00323, 2-year warranty option.",Monitors,44660,54,1
+P00324,Axiom Cam 17,"Axiom Cam 17 — clear imaging and responsive controls for creators. Model P00324, 2-year warranty option.",Cameras,37660,28,1
+P00325,Flux Beat 20,"Flux Beat 20 — balanced audio and reliable wireless connectivity. Model P00325, 3-year warranty option.",Audio,15980,12,1
+P00326,Luma Sound 29,"Luma Sound 29 — balanced audio and reliable wireless connectivity. Model P00326, 2-year warranty option.",Audio,10760,63,1
+P00327,Nimbus Pro 76,"Nimbus Pro 76 — SSD storage and efficient cooling for everyday productivity. Model P00327, 1-year warranty option.",Laptops,63750,6,1
+P00328,Vector Snap 19,"Vector Snap 19 — clear imaging and responsive controls for creators. Model P00328, 1-year warranty option.",Cameras,39490,45,1
+P00329,Echo Book 81,"Echo Book 81 — SSD storage and efficient cooling for everyday productivity. Model P00329, 4-year warranty option.",Laptops,56240,1,1
+P00330,Flux Wave 69,"Flux Wave 69 — balanced audio and reliable wireless connectivity. Model P00330, 2-year warranty option.",Audio,15060,19,1
+P00331,Luma Watch 21,"Luma Watch 21 — activity tracking and comfortable all-day wear. Model P00331, 3-year warranty option.",Wearables,1950,47,1
+P00332,Zenith Charge 60,"Zenith Charge 60 — durable materials and compact desk-friendly design. Model P00332, 1-year warranty option.",Accessories,2610,52,1
+P00333,Flux Vision 52,"Flux Vision 52 — sharp colors and low-glare viewing for work. Model P00333, 2-year warranty option.",Monitors,39020,0,1
+P00334,Echo Dock 99,"Echo Dock 99 — durable materials and compact desk-friendly design. Model P00334, 4-year warranty option.",Accessories,6410,25,1
+P00335,Axiom View 81,"Axiom View 81 — sharp colors and low-glare viewing for work. Model P00335, 3-year warranty option.",Monitors,44730,41,1
+P00336,Nimbus Sound 32,"Nimbus Sound 32 — balanced audio and reliable wireless connectivity. Model P00336, 2-year warranty option.",Audio,5490,51,1
+P00337,Axiom Panel 46,"Axiom Panel 46 — sharp colors and low-glare viewing for work. Model P00337, 3-year warranty option.",Monitors,47080,63,1
+P00338,Nova Buds 34,"Nova Buds 34 — balanced audio and reliable wireless connectivity. Model P00338, 1-year warranty option.",Audio,17180,61,1
+P00339,Axiom Keys 55,"Axiom Keys 55 — durable materials and compact desk-friendly design. Model P00339, 2-year warranty option.",Accessories,9390,0,1
+P00340,Nova Sound 23,"Nova Sound 23 — balanced audio and reliable wireless connectivity. Model P00340, 4-year warranty option.",Audio,8190,0,1
+P00341,Volt Sound 57,"Volt Sound 57 — balanced audio and reliable wireless connectivity. Model P00341, 3-year warranty option.",Audio,17180,0,1
+P00342,Vector View 21,"Vector View 21 — sharp colors and low-glare viewing for work. Model P00342, 3-year warranty option.",Monitors,31840,47,1
+P00343,Luma Keys 16,"Luma Keys 16 — durable materials and compact desk-friendly design. Model P00343, 4-year warranty option.",Accessories,11760,49,1
+P00344,Zenith Screen 25,"Zenith Screen 25 — sharp colors and low-glare viewing for work. Model P00344, 2-year warranty option.",Monitors,39840,17,1
+P00345,Zenith Buds 28,"Zenith Buds 28 — balanced audio and reliable wireless connectivity. Model P00345, 2-year warranty option.",Audio,2460,8,1
+P00346,Aster Air 86,"Aster Air 86 — SSD storage and efficient cooling for everyday productivity. Model P00346, 2-year warranty option.",Laptops,45440,52,1
+P00347,Vector Fit 25,"Vector Fit 25 — activity tracking and comfortable all-day wear. Model P00347, 1-year warranty option.",Wearables,2580,0,1
+P00348,Zenith Cam 10,"Zenith Cam 10 — clear imaging and responsive controls for creators. Model P00348, 3-year warranty option.",Cameras,84570,6,1
+P00349,Echo Focus 16,"Echo Focus 16 — clear imaging and responsive controls for creators. Model P00349, 1-year warranty option.",Cameras,20430,51,1
+P00350,Orbit Watch 44,"Orbit Watch 44 — activity tracking and comfortable all-day wear. Model P00350, 2-year warranty option.",Wearables,12240,54,1
+P00351,Volt Screen 18,"Volt Screen 18 — sharp colors and low-glare viewing for work. Model P00351, 1-year warranty option.",Monitors,23730,47,1
+P00352,Luma Focus 25,"Luma Focus 25 — clear imaging and responsive controls for creators. Model P00352, 3-year warranty option.",Cameras,47370,31,1
+P00353,Luma Sound 87,"Luma Sound 87 — balanced audio and reliable wireless connectivity. Model P00353, 4-year warranty option.",Audio,16370,12,1
+P00354,Volt View 97,"Volt View 97 — sharp colors and low-glare viewing for work. Model P00354, 1-year warranty option.",Monitors,46160,30,1
+P00355,Nimbus Shot 82,"Nimbus Shot 82 — clear imaging and responsive controls for creators. Model P00355, 4-year warranty option.",Cameras,89860,35,1
+P00356,Echo Wave 48,"Echo Wave 48 — balanced audio and reliable wireless connectivity. Model P00356, 2-year warranty option.",Audio,7590,39,1
+P00357,Echo Watch 21,"Echo Watch 21 — activity tracking and comfortable all-day wear. Model P00357, 1-year warranty option.",Wearables,15740,58,1
+P00358,Vector Dock 43,"Vector Dock 43 — durable materials and compact desk-friendly design. Model P00358, 4-year warranty option.",Accessories,8460,15,1
+P00359,Orbit Snap 37,"Orbit Snap 37 — clear imaging and responsive controls for creators. Model P00359, 2-year warranty option.",Cameras,72200,19,1
+P00360,Luma Beat 24,"Luma Beat 24 — balanced audio and reliable wireless connectivity. Model P00360, 2-year warranty option.",Audio,10810,60,1
+P00361,Flux Dock 99,"Flux Dock 99 — durable materials and compact desk-friendly design. Model P00361, 3-year warranty option.",Accessories,980,7,1
+P00362,Nimbus Watch 45,"Nimbus Watch 45 — activity tracking and comfortable all-day wear. Model P00362, 1-year warranty option.",Wearables,13500,18,1
+P00363,Pixel Focus 57,"Pixel Focus 57 — clear imaging and responsive controls for creators. Model P00363, 4-year warranty option.",Cameras,22960,31,1
+P00364,Orbit Buds 99,"Orbit Buds 99 — balanced audio and reliable wireless connectivity. Model P00364, 4-year warranty option.",Audio,15470,48,1
+P00365,Volt Book 12,"Volt Book 12 — SSD storage and efficient cooling for everyday productivity. Model P00365, 4-year warranty option.",Laptops,80670,2,1
+P00366,Nimbus Shot 81,"Nimbus Shot 81 — clear imaging and responsive controls for creators. Model P00366, 2-year warranty option.",Cameras,37330,51,1
+P00367,Orbit Charge 51,"Orbit Charge 51 — durable materials and compact desk-friendly design. Model P00367, 2-year warranty option.",Accessories,5530,3,1
+P00368,Orbit Charge 94,"Orbit Charge 94 — durable materials and compact desk-friendly design. Model P00368, 3-year warranty option.",Accessories,3620,9,1
+P00369,Volt Book 36,"Volt Book 36 — SSD storage and efficient cooling for everyday productivity. Model P00369, 4-year warranty option.",Laptops,33550,61,1
+P00370,Zenith Buds 50,"Zenith Buds 50 — balanced audio and reliable wireless connectivity. Model P00370, 1-year warranty option.",Audio,10440,53,1
+P00371,Axiom Wave 77,"Axiom Wave 77 — balanced audio and reliable wireless connectivity. Model P00371, 1-year warranty option.",Audio,14420,48,1
+P00372,Pixel Watch 67,"Pixel Watch 67 — activity tracking and comfortable all-day wear. Model P00372, 3-year warranty option.",Wearables,7790,52,1
+P00373,Orbit Keys 79,"Orbit Keys 79 — durable materials and compact desk-friendly design. Model P00373, 1-year warranty option.",Accessories,1500,0,1
+P00374,Nova Sound 13,"Nova Sound 13 — balanced audio and reliable wireless connectivity. Model P00374, 1-year warranty option.",Audio,13500,33,1
+P00375,Vector View 65,"Vector View 65 — sharp colors and low-glare viewing for work. Model P00375, 2-year warranty option.",Monitors,9510,42,1
+P00376,Flux Focus 58,"Flux Focus 58 — clear imaging and responsive controls for creators. Model P00376, 4-year warranty option.",Cameras,52850,54,1
+P00377,Aster Pulse 16,"Aster Pulse 16 — activity tracking and comfortable all-day wear. Model P00377, 4-year warranty option.",Wearables,8870,41,1
+P00378,Echo Studio 96,"Echo Studio 96 — SSD storage and efficient cooling for everyday productivity. Model P00378, 2-year warranty option.",Laptops,69250,18,1
+P00379,Orbit Fit 76,"Orbit Fit 76 — activity tracking and comfortable all-day wear. Model P00379, 4-year warranty option.",Wearables,8000,49,1
+P00380,Flux Charge 34,"Flux Charge 34 — durable materials and compact desk-friendly design. Model P00380, 4-year warranty option.",Accessories,10600,56,1
+P00381,Axiom Pulse 43,"Axiom Pulse 43 — activity tracking and comfortable all-day wear. Model P00381, 2-year warranty option.",Wearables,11690,39,1
+P00382,Vector Focus 63,"Vector Focus 63 — clear imaging and responsive controls for creators. Model P00382, 1-year warranty option.",Cameras,28730,48,1
+P00383,Echo Cam 79,"Echo Cam 79 — clear imaging and responsive controls for creators. Model P00383, 2-year warranty option.",Cameras,60340,21,1
+P00384,Zenith View 63,"Zenith View 63 — sharp colors and low-glare viewing for work. Model P00384, 4-year warranty option.",Monitors,39110,20,1
+P00385,Pixel Pulse 83,"Pixel Pulse 83 — activity tracking and comfortable all-day wear. Model P00385, 1-year warranty option.",Wearables,4180,11,1
+P00386,Axiom Air 75,"Axiom Air 75 — SSD storage and efficient cooling for everyday productivity. Model P00386, 1-year warranty option.",Laptops,95850,10,1
+P00387,Pixel Beat 88,"Pixel Beat 88 — balanced audio and reliable wireless connectivity. Model P00387, 4-year warranty option.",Audio,6290,15,1
+P00388,Nimbus Wave 35,"Nimbus Wave 35 — balanced audio and reliable wireless connectivity. Model P00388, 2-year warranty option.",Audio,3820,50,1
+P00389,Nimbus Air 56,"Nimbus Air 56 — SSD storage and efficient cooling for everyday productivity. Model P00389, 1-year warranty option.",Laptops,69120,7,1
+P00390,Echo Studio 20,"Echo Studio 20 — SSD storage and efficient cooling for everyday productivity. Model P00390, 2-year warranty option.",Laptops,33620,62,1
+P00391,Pixel Snap 74,"Pixel Snap 74 — clear imaging and responsive controls for creators. Model P00391, 1-year warranty option.",Cameras,30270,0,1
+P00392,Luma Shot 13,"Luma Shot 13 — clear imaging and responsive controls for creators. Model P00392, 4-year warranty option.",Cameras,63970,65,1
+P00393,Axiom Dock 81,"Axiom Dock 81 — durable materials and compact desk-friendly design. Model P00393, 4-year warranty option.",Accessories,1550,0,1
+P00394,Orbit Screen 37,"Orbit Screen 37 — sharp colors and low-glare viewing for work. Model P00394, 2-year warranty option.",Monitors,21290,6,1
+P00395,Vector Vision 85,"Vector Vision 85 — sharp colors and low-glare viewing for work. Model P00395, 2-year warranty option.",Monitors,9590,0,1
+P00396,Luma Keys 59,"Luma Keys 59 — durable materials and compact desk-friendly design. Model P00396, 4-year warranty option.",Accessories,8500,31,1
+P00397,Axiom Cam 87,"Axiom Cam 87 — clear imaging and responsive controls for creators. Model P00397, 2-year warranty option.",Cameras,64810,40,1
+P00398,Pixel Pulse 38,"Pixel Pulse 38 — activity tracking and comfortable all-day wear. Model P00398, 1-year warranty option.",Wearables,14880,10,1
+P00399,Axiom Snap 85,"Axiom Snap 85 — clear imaging and responsive controls for creators. Model P00399, 1-year warranty option.",Cameras,67510,59,1
+P00400,Echo Hub 14,"Echo Hub 14 — durable materials and compact desk-friendly design. Model P00400, 3-year warranty option.",Accessories,11630,15,1
+P00401,Flux Sound 17,"Flux Sound 17 — balanced audio and reliable wireless connectivity. Model P00401, 2-year warranty option.",Audio,13650,38,1
+P00402,Nimbus Buds 62,"Nimbus Buds 62 — balanced audio and reliable wireless connectivity. Model P00402, 2-year warranty option.",Audio,3220,30,1
+P00403,Volt Keys 33,"Volt Keys 33 — durable materials and compact desk-friendly design. Model P00403, 4-year warranty option.",Accessories,7700,48,1
+P00404,Axiom Air 43,"Axiom Air 43 — SSD storage and efficient cooling for everyday productivity. Model P00404, 3-year warranty option.",Laptops,35070,27,1
+P00405,Axiom Band 33,"Axiom Band 33 — activity tracking and comfortable all-day wear. Model P00405, 4-year warranty option.",Wearables,12920,0,1
+P00406,Luma Watch 33,"Luma Watch 33 — activity tracking and comfortable all-day wear. Model P00406, 2-year warranty option.",Wearables,3410,47,1
+P00407,Axiom Sound 88,"Axiom Sound 88 — balanced audio and reliable wireless connectivity. Model P00407, 1-year warranty option.",Audio,8990,38,1
+P00408,Nimbus Watch 99,"Nimbus Watch 99 — activity tracking and comfortable all-day wear. Model P00408, 1-year warranty option.",Wearables,18220,0,1
+P00409,Nimbus Keys 98,"Nimbus Keys 98 — durable materials and compact desk-friendly design. Model P00409, 4-year warranty option.",Accessories,3810,0,1
+P00410,Echo Vision 58,"Echo Vision 58 — sharp colors and low-glare viewing for work. Model P00410, 2-year warranty option.",Monitors,48260,48,1
+P00411,Vector Focus 28,"Vector Focus 28 — clear imaging and responsive controls for creators. Model P00411, 1-year warranty option.",Cameras,32560,0,1
+P00412,Volt Air 20,"Volt Air 20 — SSD storage and efficient cooling for everyday productivity. Model P00412, 4-year warranty option.",Laptops,60520,42,1
+P00413,Echo Dock 93,"Echo Dock 93 — durable materials and compact desk-friendly design. Model P00413, 4-year warranty option.",Accessories,7080,20,1
+P00414,Luma Sound 72,"Luma Sound 72 — balanced audio and reliable wireless connectivity. Model P00414, 2-year warranty option.",Audio,3020,5,1
+P00415,Axiom View 78,"Axiom View 78 — sharp colors and low-glare viewing for work. Model P00415, 3-year warranty option.",Monitors,38970,59,1
+P00416,Vector Keys 27,"Vector Keys 27 — durable materials and compact desk-friendly design. Model P00416, 1-year warranty option.",Accessories,3710,30,1
+P00417,Pixel Screen 43,"Pixel Screen 43 — sharp colors and low-glare viewing for work. Model P00417, 4-year warranty option.",Monitors,45410,10,1
+P00418,Pixel Wave 49,"Pixel Wave 49 — balanced audio and reliable wireless connectivity. Model P00418, 4-year warranty option.",Audio,6430,0,1
+P00419,Vector Band 24,"Vector Band 24 — activity tracking and comfortable all-day wear. Model P00419, 1-year warranty option.",Wearables,5310,15,1
+P00420,Axiom Band 68,"Axiom Band 68 — activity tracking and comfortable all-day wear. Model P00420, 2-year warranty option.",Wearables,19840,33,1
+P00421,Flux Air 17,"Flux Air 17 — SSD storage and efficient cooling for everyday productivity. Model P00421, 3-year warranty option.",Laptops,52240,24,1
+P00422,Vector Band 83,"Vector Band 83 — activity tracking and comfortable all-day wear. Model P00422, 2-year warranty option.",Wearables,2980,43,1
+P00423,Pixel Dock 12,"Pixel Dock 12 — durable materials and compact desk-friendly design. Model P00423, 1-year warranty option.",Accessories,1390,3,1
+P00424,Orbit Buds 56,"Orbit Buds 56 — balanced audio and reliable wireless connectivity. Model P00424, 3-year warranty option.",Audio,7220,54,1
+P00425,Flux Fit 95,"Flux Fit 95 — activity tracking and comfortable all-day wear. Model P00425, 3-year warranty option.",Wearables,3610,2,1
+P00426,Nimbus Air 33,"Nimbus Air 33 — SSD storage and efficient cooling for everyday productivity. Model P00426, 3-year warranty option.",Laptops,33040,0,1
+P00427,Volt Focus 19,"Volt Focus 19 — clear imaging and responsive controls for creators. Model P00427, 4-year warranty option.",Cameras,51910,51,1
+P00428,Echo Air 60,"Echo Air 60 — SSD storage and efficient cooling for everyday productivity. Model P00428, 1-year warranty option.",Laptops,39250,15,1
+P00429,Aster Screen 16,"Aster Screen 16 — sharp colors and low-glare viewing for work. Model P00429, 1-year warranty option.",Monitors,46770,65,1
+P00430,Orbit Charge 38,"Orbit Charge 38 — durable materials and compact desk-friendly design. Model P00430, 3-year warranty option.",Accessories,10520,33,1
+P00431,Axiom Screen 17,"Axiom Screen 17 — sharp colors and low-glare viewing for work. Model P00431, 2-year warranty option.",Monitors,16390,0,1
+P00432,Pixel Screen 10,"Pixel Screen 10 — sharp colors and low-glare viewing for work. Model P00432, 3-year warranty option.",Monitors,24930,20,1
+P00433,Nova Snap 94,"Nova Snap 94 — clear imaging and responsive controls for creators. Model P00433, 2-year warranty option.",Cameras,80440,16,1
+P00434,Aster Pulse 13,"Aster Pulse 13 — activity tracking and comfortable all-day wear. Model P00434, 3-year warranty option.",Wearables,17190,6,1
+P00435,Pixel Buds 20,"Pixel Buds 20 — balanced audio and reliable wireless connectivity. Model P00435, 3-year warranty option.",Audio,14710,24,1
+P00436,Echo Cam 74,"Echo Cam 74 — clear imaging and responsive controls for creators. Model P00436, 3-year warranty option.",Cameras,33440,61,1
+P00437,Luma Cam 65,"Luma Cam 65 — clear imaging and responsive controls for creators. Model P00437, 2-year warranty option.",Cameras,68080,59,1
+P00438,Flux Beat 69,"Flux Beat 69 — balanced audio and reliable wireless connectivity. Model P00438, 3-year warranty option.",Audio,1790,18,1
+P00439,Pixel Charge 72,"Pixel Charge 72 — durable materials and compact desk-friendly design. Model P00439, 4-year warranty option.",Accessories,4670,21,1
+P00440,Orbit Air 66,"Orbit Air 66 — SSD storage and efficient cooling for everyday productivity. Model P00440, 3-year warranty option.",Laptops,38550,55,1
+P00441,Aster Charge 65,"Aster Charge 65 — durable materials and compact desk-friendly design. Model P00441, 4-year warranty option.",Accessories,9300,0,1
+P00442,Vector Watch 96,"Vector Watch 96 — activity tracking and comfortable all-day wear. Model P00442, 1-year warranty option.",Wearables,2710,56,1
+P00443,Orbit Book 87,"Orbit Book 87 — SSD storage and efficient cooling for everyday productivity. Model P00443, 3-year warranty option.",Laptops,96430,59,1
+P00444,Flux Screen 11,"Flux Screen 11 — sharp colors and low-glare viewing for work. Model P00444, 1-year warranty option.",Monitors,44250,6,1
+P00445,Nova Hub 24,"Nova Hub 24 — durable materials and compact desk-friendly design. Model P00445, 2-year warranty option.",Accessories,9920,10,1
+P00446,Volt Fit 51,"Volt Fit 51 — activity tracking and comfortable all-day wear. Model P00446, 1-year warranty option.",Wearables,13690,0,1
+P00447,Orbit Panel 43,"Orbit Panel 43 — sharp colors and low-glare viewing for work. Model P00447, 1-year warranty option.",Monitors,45390,35,1
+P00448,Zenith Buds 74,"Zenith Buds 74 — balanced audio and reliable wireless connectivity. Model P00448, 2-year warranty option.",Audio,6530,20,1
+P00449,Vector Air 22,"Vector Air 22 — SSD storage and efficient cooling for everyday productivity. Model P00449, 4-year warranty option.",Laptops,61440,41,1
+P00450,Luma Beat 74,"Luma Beat 74 — balanced audio and reliable wireless connectivity. Model P00450, 1-year warranty option.",Audio,16790,12,1
+P00451,Nimbus Wave 60,"Nimbus Wave 60 — balanced audio and reliable wireless connectivity. Model P00451, 2-year warranty option.",Audio,16710,54,1
+P00452,Flux Sound 70,"Flux Sound 70 — balanced audio and reliable wireless connectivity. Model P00452, 4-year warranty option.",Audio,1880,14,1
+P00453,Axiom Shot 33,"Axiom Shot 33 — clear imaging and responsive controls for creators. Model P00453, 4-year warranty option.",Cameras,60520,41,1
+P00454,Zenith Dock 75,"Zenith Dock 75 — durable materials and compact desk-friendly design. Model P00454, 4-year warranty option.",Accessories,6840,5,1
+P00455,Nimbus Buds 32,"Nimbus Buds 32 — balanced audio and reliable wireless connectivity. Model P00455, 2-year warranty option.",Audio,8270,3,1
+P00456,Orbit Cam 15,"Orbit Cam 15 — clear imaging and responsive controls for creators. Model P00456, 2-year warranty option.",Cameras,60430,5,1
+P00457,Nova Buds 22,"Nova Buds 22 — balanced audio and reliable wireless connectivity. Model P00457, 2-year warranty option.",Audio,10240,16,1
+P00458,Luma Charge 47,"Luma Charge 47 — durable materials and compact desk-friendly design. Model P00458, 3-year warranty option.",Accessories,11420,27,1
+P00459,Aster Hub 29,"Aster Hub 29 — durable materials and compact desk-friendly design. Model P00459, 3-year warranty option.",Accessories,8350,8,1
+P00460,Aster Keys 22,"Aster Keys 22 — durable materials and compact desk-friendly design. Model P00460, 2-year warranty option.",Accessories,5640,41,1
+P00461,Nova Focus 81,"Nova Focus 81 — clear imaging and responsive controls for creators. Model P00461, 3-year warranty option.",Cameras,47670,0,1
+P00462,Orbit Focus 50,"Orbit Focus 50 — clear imaging and responsive controls for creators. Model P00462, 1-year warranty option.",Cameras,57480,4,1
+P00463,Vector Screen 54,"Vector Screen 54 — sharp colors and low-glare viewing for work. Model P00463, 3-year warranty option.",Monitors,18900,19,1
+P00464,Flux Air 86,"Flux Air 86 — SSD storage and efficient cooling for everyday productivity. Model P00464, 4-year warranty option.",Laptops,89080,45,1
+P00465,Flux Wave 77,"Flux Wave 77 — balanced audio and reliable wireless connectivity. Model P00465, 4-year warranty option.",Audio,17240,0,1
+P00466,Nova Shot 73,"Nova Shot 73 — clear imaging and responsive controls for creators. Model P00466, 4-year warranty option.",Cameras,36550,50,1
+P00467,Luma Vision 50,"Luma Vision 50 — sharp colors and low-glare viewing for work. Model P00467, 4-year warranty option.",Monitors,10650,59,1
+P00468,Luma Sound 52,"Luma Sound 52 — balanced audio and reliable wireless connectivity. Model P00468, 4-year warranty option.",Audio,3410,12,1
+P00469,Nimbus Panel 47,"Nimbus Panel 47 — sharp colors and low-glare viewing for work. Model P00469, 2-year warranty option.",Monitors,41870,30,1
+P00470,Luma Snap 37,"Luma Snap 37 — clear imaging and responsive controls for creators. Model P00470, 4-year warranty option.",Cameras,63260,15,1
+P00471,Luma Watch 16,"Luma Watch 16 — activity tracking and comfortable all-day wear. Model P00471, 3-year warranty option.",Wearables,12840,17,1
+P00472,Vector Book 29,"Vector Book 29 — SSD storage and efficient cooling for everyday productivity. Model P00472, 1-year warranty option.",Laptops,41450,20,1
+P00473,Zenith Panel 22,"Zenith Panel 22 — sharp colors and low-glare viewing for work. Model P00473, 1-year warranty option.",Monitors,18340,47,1
+P00474,Vector Vision 46,"Vector Vision 46 — sharp colors and low-glare viewing for work. Model P00474, 1-year warranty option.",Monitors,25190,37,1
+P00475,Echo Shot 15,"Echo Shot 15 — clear imaging and responsive controls for creators. Model P00475, 3-year warranty option.",Cameras,72310,0,1
+P00476,Orbit Cam 33,"Orbit Cam 33 — clear imaging and responsive controls for creators. Model P00476, 2-year warranty option.",Cameras,86850,53,1
+P00477,Flux Keys 91,"Flux Keys 91 — durable materials and compact desk-friendly design. Model P00477, 2-year warranty option.",Accessories,8210,19,1
+P00478,Luma Air 26,"Luma Air 26 — SSD storage and efficient cooling for everyday productivity. Model P00478, 2-year warranty option.",Laptops,52400,47,1
+P00479,Axiom Fit 60,"Axiom Fit 60 — activity tracking and comfortable all-day wear. Model P00479, 3-year warranty option.",Wearables,14030,29,1
+P00480,Pixel Sound 43,"Pixel Sound 43 — balanced audio and reliable wireless connectivity. Model P00480, 4-year warranty option.",Audio,4990,25,1
+P00481,Vector Keys 57,"Vector Keys 57 — durable materials and compact desk-friendly design. Model P00481, 2-year warranty option.",Accessories,2300,58,1
+P00482,Luma Beat 35,"Luma Beat 35 — balanced audio and reliable wireless connectivity. Model P00482, 3-year warranty option.",Audio,2310,8,1
+P00483,Echo Hub 49,"Echo Hub 49 — durable materials and compact desk-friendly design. Model P00483, 3-year warranty option.",Accessories,7580,0,1
+P00484,Axiom View 34,"Axiom View 34 — sharp colors and low-glare viewing for work. Model P00484, 3-year warranty option.",Monitors,37990,61,1
+P00485,Nimbus Focus 35,"Nimbus Focus 35 — clear imaging and responsive controls for creators. Model P00485, 3-year warranty option.",Cameras,50500,59,1
+P00486,Vector Band 38,"Vector Band 38 — activity tracking and comfortable all-day wear. Model P00486, 2-year warranty option.",Wearables,2920,51,1
+P00487,Aster Pro 89,"Aster Pro 89 — SSD storage and efficient cooling for everyday productivity. Model P00487, 4-year warranty option.",Laptops,85520,61,1
+P00488,Flux Wave 42,"Flux Wave 42 — balanced audio and reliable wireless connectivity. Model P00488, 2-year warranty option.",Audio,4540,16,1
+P00489,Nova Hub 12,"Nova Hub 12 — durable materials and compact desk-friendly design. Model P00489, 3-year warranty option.",Accessories,8170,42,1
+P00490,Flux Watch 10,"Flux Watch 10 — activity tracking and comfortable all-day wear. Model P00490, 2-year warranty option.",Wearables,9410,50,1
+P00491,Aster Pro 99,"Aster Pro 99 — SSD storage and efficient cooling for everyday productivity. Model P00491, 1-year warranty option.",Laptops,41310,0,1
+P00492,Volt Buds 95,"Volt Buds 95 — balanced audio and reliable wireless connectivity. Model P00492, 3-year warranty option.",Audio,9040,0,1
+P00493,Pixel Fit 78,"Pixel Fit 78 — activity tracking and comfortable all-day wear. Model P00493, 3-year warranty option.",Wearables,4000,54,1
+P00494,Echo Wave 44,"Echo Wave 44 — balanced audio and reliable wireless connectivity. Model P00494, 4-year warranty option.",Audio,14500,33,1
+P00495,Nimbus Wave 25,"Nimbus Wave 25 — balanced audio and reliable wireless connectivity. Model P00495, 4-year warranty option.",Audio,7850,58,1
+P00496,Volt Buds 86,"Volt Buds 86 — balanced audio and reliable wireless connectivity. Model P00496, 4-year warranty option.",Audio,16010,37,1
+P00497,Vector Band 25,"Vector Band 25 — activity tracking and comfortable all-day wear. Model P00497, 2-year warranty option.",Wearables,21920,61,1
+P00498,Echo Focus 56,"Echo Focus 56 — clear imaging and responsive controls for creators. Model P00498, 1-year warranty option.",Cameras,68500,51,1
+P00499,Pixel Shot 30,"Pixel Shot 30 — clear imaging and responsive controls for creators. Model P00499, 3-year warranty option.",Cameras,43830,0,1
+P00500,Flux Charge 88,"Flux Charge 88 — durable materials and compact desk-friendly design. Model P00500, 3-year warranty option.",Accessories,6060,64,1
+P00501,Nova Wave 32,"Nova Wave 32 — balanced audio and reliable wireless connectivity. Model P00501, 3-year warranty option.",Audio,7520,20,1
+P00502,Zenith Sound 74,"Zenith Sound 74 — balanced audio and reliable wireless connectivity. Model P00502, 1-year warranty option.",Audio,8910,2,1
+P00503,Axiom Keys 34,"Axiom Keys 34 — durable materials and compact desk-friendly design. Model P00503, 2-year warranty option.",Accessories,3320,18,1
+P00504,Flux Charge 72,"Flux Charge 72 — durable materials and compact desk-friendly design. Model P00504, 2-year warranty option.",Accessories,1470,8,1
+P00505,Aster Pro 37,"Aster Pro 37 — SSD storage and efficient cooling for everyday productivity. Model P00505, 2-year warranty option.",Laptops,105510,26,1
+P00506,Nimbus Studio 69,"Nimbus Studio 69 — SSD storage and efficient cooling for everyday productivity. Model P00506, 2-year warranty option.",Laptops,102040,10,1
+P00507,Echo Wave 62,"Echo Wave 62 — balanced audio and reliable wireless connectivity. Model P00507, 3-year warranty option.",Audio,8330,65,1
+P00508,Vector Studio 92,"Vector Studio 92 — SSD storage and efficient cooling for everyday productivity. Model P00508, 3-year warranty option.",Laptops,107110,11,1
+P00509,Orbit Charge 99,"Orbit Charge 99 — durable materials and compact desk-friendly design. Model P00509, 4-year warranty option.",Accessories,7780,19,1
+P00510,Luma Band 78,"Luma Band 78 — activity tracking and comfortable all-day wear. Model P00510, 4-year warranty option.",Wearables,11690,63,1
+P00511,Zenith Wave 94,"Zenith Wave 94 — balanced audio and reliable wireless connectivity. Model P00511, 4-year warranty option.",Audio,5300,30,1
+P00512,Pixel Watch 57,"Pixel Watch 57 — activity tracking and comfortable all-day wear. Model P00512, 3-year warranty option.",Wearables,18130,26,1
+P00513,Nimbus Vision 47,"Nimbus Vision 47 — sharp colors and low-glare viewing for work. Model P00513, 4-year warranty option.",Monitors,41520,21,1
+P00514,Axiom Screen 81,"Axiom Screen 81 — sharp colors and low-glare viewing for work. Model P00514, 2-year warranty option.",Monitors,24280,46,1
+P00515,Nova Air 93,"Nova Air 93 — SSD storage and efficient cooling for everyday productivity. Model P00515, 4-year warranty option.",Laptops,67530,58,1
+P00516,Luma Hub 66,"Luma Hub 66 — durable materials and compact desk-friendly design. Model P00516, 1-year warranty option.",Accessories,5640,14,1
+P00517,Pixel Vision 55,"Pixel Vision 55 — sharp colors and low-glare viewing for work. Model P00517, 3-year warranty option.",Monitors,42450,57,1
+P00518,Nimbus Air 92,"Nimbus Air 92 — SSD storage and efficient cooling for everyday productivity. Model P00518, 3-year warranty option.",Laptops,61810,32,1
+P00519,Nova Sound 71,"Nova Sound 71 — balanced audio and reliable wireless connectivity. Model P00519, 2-year warranty option.",Audio,17510,11,1
+P00520,Axiom Pro 20,"Axiom Pro 20 — SSD storage and efficient cooling for everyday productivity. Model P00520, 3-year warranty option.",Laptops,37450,44,1
+P00521,Echo Pro 81,"Echo Pro 81 — SSD storage and efficient cooling for everyday productivity. Model P00521, 2-year warranty option.",Laptops,75540,58,1
+P00522,Flux Buds 42,"Flux Buds 42 — balanced audio and reliable wireless connectivity. Model P00522, 2-year warranty option.",Audio,13750,37,1
+P00523,Luma Fit 18,"Luma Fit 18 — activity tracking and comfortable all-day wear. Model P00523, 1-year warranty option.",Wearables,11350,24,1
+P00524,Aster Keys 23,"Aster Keys 23 — durable materials and compact desk-friendly design. Model P00524, 2-year warranty option.",Accessories,7610,1,1
+P00525,Luma Panel 68,"Luma Panel 68 — sharp colors and low-glare viewing for work. Model P00525, 4-year warranty option.",Monitors,18330,35,1
+P00526,Volt Sound 34,"Volt Sound 34 — balanced audio and reliable wireless connectivity. Model P00526, 1-year warranty option.",Audio,5450,31,1
+P00527,Aster Wave 96,"Aster Wave 96 — balanced audio and reliable wireless connectivity. Model P00527, 2-year warranty option.",Audio,7110,7,1
+P00528,Orbit Sound 63,"Orbit Sound 63 — balanced audio and reliable wireless connectivity. Model P00528, 3-year warranty option.",Audio,9380,39,1
+P00529,Luma Sound 73,"Luma Sound 73 — balanced audio and reliable wireless connectivity. Model P00529, 4-year warranty option.",Audio,13590,63,1
+P00530,Nova Studio 23,"Nova Studio 23 — SSD storage and efficient cooling for everyday productivity. Model P00530, 4-year warranty option.",Laptops,49960,1,1
+P00531,Flux Charge 11,"Flux Charge 11 — durable materials and compact desk-friendly design. Model P00531, 1-year warranty option.",Accessories,3540,58,1
+P00532,Axiom Band 39,"Axiom Band 39 — activity tracking and comfortable all-day wear. Model P00532, 4-year warranty option.",Wearables,18890,17,1
+P00533,Nova Air 53,"Nova Air 53 — SSD storage and efficient cooling for everyday productivity. Model P00533, 2-year warranty option.",Laptops,105730,12,1
+P00534,Orbit Hub 92,"Orbit Hub 92 — durable materials and compact desk-friendly design. Model P00534, 2-year warranty option.",Accessories,4390,0,1
+P00535,Zenith Band 39,"Zenith Band 39 — activity tracking and comfortable all-day wear. Model P00535, 4-year warranty option.",Wearables,19330,28,1
+P00536,Aster Air 70,"Aster Air 70 — SSD storage and efficient cooling for everyday productivity. Model P00536, 1-year warranty option.",Laptops,47650,24,1
+P00537,Luma Studio 87,"Luma Studio 87 — SSD storage and efficient cooling for everyday productivity. Model P00537, 2-year warranty option.",Laptops,74200,53,1
+P00538,Vector Band 64,"Vector Band 64 — activity tracking and comfortable all-day wear. Model P00538, 4-year warranty option.",Wearables,2630,57,1
+P00539,Pixel Dock 42,"Pixel Dock 42 — durable materials and compact desk-friendly design. Model P00539, 2-year warranty option.",Accessories,3780,46,1
+P00540,Pixel Charge 43,"Pixel Charge 43 — durable materials and compact desk-friendly design. Model P00540, 2-year warranty option.",Accessories,750,0,1
+P00541,Pixel Fit 17,"Pixel Fit 17 — activity tracking and comfortable all-day wear. Model P00541, 2-year warranty option.",Wearables,20540,4,1
+P00542,Echo Cam 57,"Echo Cam 57 — clear imaging and responsive controls for creators. Model P00542, 3-year warranty option.",Cameras,59690,37,1
+P00543,Volt Shot 65,"Volt Shot 65 — clear imaging and responsive controls for creators. Model P00543, 4-year warranty option.",Cameras,23820,20,1
+P00544,Nimbus View 77,"Nimbus View 77 — sharp colors and low-glare viewing for work. Model P00544, 1-year warranty option.",Monitors,27350,9,1
+P00545,Orbit Dock 97,"Orbit Dock 97 — durable materials and compact desk-friendly design. Model P00545, 3-year warranty option.",Accessories,3510,50,1
+P00546,Vector Sound 96,"Vector Sound 96 — balanced audio and reliable wireless connectivity. Model P00546, 4-year warranty option.",Audio,4230,4,1
+P00547,Zenith Hub 47,"Zenith Hub 47 — durable materials and compact desk-friendly design. Model P00547, 2-year warranty option.",Accessories,2930,56,1
+P00548,Luma Sound 56,"Luma Sound 56 — balanced audio and reliable wireless connectivity. Model P00548, 4-year warranty option.",Audio,2740,10,1
+P00549,Pixel Beat 88,"Pixel Beat 88 — balanced audio and reliable wireless connectivity. Model P00549, 3-year warranty option.",Audio,11120,16,1
+P00550,Volt Hub 42,"Volt Hub 42 — durable materials and compact desk-friendly design. Model P00550, 4-year warranty option.",Accessories,11320,23,1
+P00551,Luma Snap 90,"Luma Snap 90 — clear imaging and responsive controls for creators. Model P00551, 1-year warranty option.",Cameras,74840,44,1
+P00552,Nimbus Cam 29,"Nimbus Cam 29 — clear imaging and responsive controls for creators. Model P00552, 3-year warranty option.",Cameras,47970,0,1
+P00553,Nimbus Charge 44,"Nimbus Charge 44 — durable materials and compact desk-friendly design. Model P00553, 3-year warranty option.",Accessories,2850,12,1
+P00554,Axiom Focus 19,"Axiom Focus 19 — clear imaging and responsive controls for creators. Model P00554, 2-year warranty option.",Cameras,54960,30,1
+P00555,Luma Wave 42,"Luma Wave 42 — balanced audio and reliable wireless connectivity. Model P00555, 2-year warranty option.",Audio,13510,40,1
+P00556,Zenith Watch 98,"Zenith Watch 98 — activity tracking and comfortable all-day wear. Model P00556, 4-year warranty option.",Wearables,1620,10,1
+P00557,Nimbus Shot 47,"Nimbus Shot 47 — clear imaging and responsive controls for creators. Model P00557, 2-year warranty option.",Cameras,22040,5,1
+P00558,Nova Air 13,"Nova Air 13 — SSD storage and efficient cooling for everyday productivity. Model P00558, 2-year warranty option.",Laptops,59470,44,1
+P00559,Vector Buds 78,"Vector Buds 78 — balanced audio and reliable wireless connectivity. Model P00559, 3-year warranty option.",Audio,8780,63,1
+P00560,Axiom Charge 33,"Axiom Charge 33 — durable materials and compact desk-friendly design. Model P00560, 3-year warranty option.",Accessories,4690,65,1
+P00561,Nova Fit 89,"Nova Fit 89 — activity tracking and comfortable all-day wear. Model P00561, 4-year warranty option.",Wearables,13600,45,1
+P00562,Orbit Pulse 63,"Orbit Pulse 63 — activity tracking and comfortable all-day wear. Model P00562, 4-year warranty option.",Wearables,15340,8,1
+P00563,Echo Cam 79,"Echo Cam 79 — clear imaging and responsive controls for creators. Model P00563, 2-year warranty option.",Cameras,77970,48,1
+P00564,Flux Snap 69,"Flux Snap 69 — clear imaging and responsive controls for creators. Model P00564, 2-year warranty option.",Cameras,26420,49,1
+P00565,Luma Focus 90,"Luma Focus 90 — clear imaging and responsive controls for creators. Model P00565, 3-year warranty option.",Cameras,81600,17,1
+P00566,Pixel Keys 12,"Pixel Keys 12 — durable materials and compact desk-friendly design. Model P00566, 1-year warranty option.",Accessories,11910,6,1
+P00567,Pixel Panel 68,"Pixel Panel 68 — sharp colors and low-glare viewing for work. Model P00567, 2-year warranty option.",Monitors,28630,7,1
+P00568,Zenith Hub 54,"Zenith Hub 54 — durable materials and compact desk-friendly design. Model P00568, 1-year warranty option.",Accessories,2960,54,1
+P00569,Orbit Fit 39,"Orbit Fit 39 — activity tracking and comfortable all-day wear. Model P00569, 3-year warranty option.",Wearables,12700,52,1
+P00570,Volt Pro 97,"Volt Pro 97 — SSD storage and efficient cooling for everyday productivity. Model P00570, 4-year warranty option.",Laptops,60530,60,1
+P00571,Aster Beat 37,"Aster Beat 37 — balanced audio and reliable wireless connectivity. Model P00571, 2-year warranty option.",Audio,13780,12,1
+P00572,Echo Watch 69,"Echo Watch 69 — activity tracking and comfortable all-day wear. Model P00572, 2-year warranty option.",Wearables,2810,56,1
+P00573,Echo Keys 31,"Echo Keys 31 — durable materials and compact desk-friendly design. Model P00573, 2-year warranty option.",Accessories,10860,17,1
+P00574,Pixel Sound 61,"Pixel Sound 61 — balanced audio and reliable wireless connectivity. Model P00574, 4-year warranty option.",Audio,12330,19,1
+P00575,Orbit Wave 96,"Orbit Wave 96 — balanced audio and reliable wireless connectivity. Model P00575, 1-year warranty option.",Audio,6310,40,1
+P00576,Vector Keys 72,"Vector Keys 72 — durable materials and compact desk-friendly design. Model P00576, 3-year warranty option.",Accessories,6960,24,1
+P00577,Orbit Watch 15,"Orbit Watch 15 — activity tracking and comfortable all-day wear. Model P00577, 3-year warranty option.",Wearables,2440,52,1
+P00578,Orbit Band 38,"Orbit Band 38 — activity tracking and comfortable all-day wear. Model P00578, 4-year warranty option.",Wearables,10730,0,1
+P00579,Echo Pulse 98,"Echo Pulse 98 — activity tracking and comfortable all-day wear. Model P00579, 3-year warranty option.",Wearables,12280,42,1
+P00580,Zenith Pulse 83,"Zenith Pulse 83 — activity tracking and comfortable all-day wear. Model P00580, 3-year warranty option.",Wearables,13540,19,1
+P00581,Flux Buds 11,"Flux Buds 11 — balanced audio and reliable wireless connectivity. Model P00581, 4-year warranty option.",Audio,10820,0,1
+P00582,Orbit Screen 85,"Orbit Screen 85 — sharp colors and low-glare viewing for work. Model P00582, 2-year warranty option.",Monitors,28110,27,1
+P00583,Nova Air 99,"Nova Air 99 — SSD storage and efficient cooling for everyday productivity. Model P00583, 2-year warranty option.",Laptops,47360,10,1
+P00584,Nova Keys 30,"Nova Keys 30 — durable materials and compact desk-friendly design. Model P00584, 1-year warranty option.",Accessories,8080,16,1
+P00585,Nimbus Watch 51,"Nimbus Watch 51 — activity tracking and comfortable all-day wear. Model P00585, 2-year warranty option.",Wearables,10640,13,1
+P00586,Axiom View 22,"Axiom View 22 — sharp colors and low-glare viewing for work. Model P00586, 4-year warranty option.",Monitors,34740,57,1
+P00587,Pixel Vision 51,"Pixel Vision 51 — sharp colors and low-glare viewing for work. Model P00587, 4-year warranty option.",Monitors,17680,19,1
+P00588,Flux Cam 60,"Flux Cam 60 — clear imaging and responsive controls for creators. Model P00588, 1-year warranty option.",Cameras,45030,32,1
+P00589,Vector Shot 54,"Vector Shot 54 — clear imaging and responsive controls for creators. Model P00589, 1-year warranty option.",Cameras,77490,15,1
+P00590,Flux Wave 38,"Flux Wave 38 — balanced audio and reliable wireless connectivity. Model P00590, 3-year warranty option.",Audio,13070,28,1
+P00591,Luma Dock 43,"Luma Dock 43 — durable materials and compact desk-friendly design. Model P00591, 3-year warranty option.",Accessories,2160,57,1
+P00592,Zenith Screen 99,"Zenith Screen 99 — sharp colors and low-glare viewing for work. Model P00592, 1-year warranty option.",Monitors,18370,36,1
+P00593,Volt Charge 54,"Volt Charge 54 — durable materials and compact desk-friendly design. Model P00593, 3-year warranty option.",Accessories,11470,55,1
+P00594,Vector Snap 33,"Vector Snap 33 — clear imaging and responsive controls for creators. Model P00594, 1-year warranty option.",Cameras,67500,60,1
+P00595,Aster Pulse 75,"Aster Pulse 75 — activity tracking and comfortable all-day wear. Model P00595, 4-year warranty option.",Wearables,20330,23,1
+P00596,Luma Snap 42,"Luma Snap 42 — clear imaging and responsive controls for creators. Model P00596, 4-year warranty option.",Cameras,83700,14,1
+P00597,Aster Sound 35,"Aster Sound 35 — balanced audio and reliable wireless connectivity. Model P00597, 2-year warranty option.",Audio,3260,0,1
+P00598,Echo Cam 67,"Echo Cam 67 — clear imaging and responsive controls for creators. Model P00598, 4-year warranty option.",Cameras,11150,51,1
+P00599,Nova Cam 15,"Nova Cam 15 — clear imaging and responsive controls for creators. Model P00599, 4-year warranty option.",Cameras,13330,39,1
+P00600,Nimbus Buds 13,"Nimbus Buds 13 — balanced audio and reliable wireless connectivity. Model P00600, 3-year warranty option.",Audio,4700,37,1
+P00601,Nova Air 66,"Nova Air 66 — SSD storage and efficient cooling for everyday productivity. Model P00601, 2-year warranty option.",Laptops,100970,59,1
+P00602,Orbit Focus 45,"Orbit Focus 45 — clear imaging and responsive controls for creators. Model P00602, 1-year warranty option.",Cameras,27990,51,1
+P00603,Nova Dock 95,"Nova Dock 95 — durable materials and compact desk-friendly design. Model P00603, 3-year warranty option.",Accessories,3900,0,1
+P00604,Echo Buds 71,"Echo Buds 71 — balanced audio and reliable wireless connectivity. Model P00604, 3-year warranty option.",Audio,13760,56,1
+P00605,Nova Fit 49,"Nova Fit 49 — activity tracking and comfortable all-day wear. Model P00605, 3-year warranty option.",Wearables,13030,0,1
+P00606,Orbit Studio 11,"Orbit Studio 11 — SSD storage and efficient cooling for everyday productivity. Model P00606, 3-year warranty option.",Laptops,67460,9,1
+P00607,Flux Air 81,"Flux Air 81 — SSD storage and efficient cooling for everyday productivity. Model P00607, 2-year warranty option.",Laptops,61870,0,1
+P00608,Luma Sound 21,"Luma Sound 21 — balanced audio and reliable wireless connectivity. Model P00608, 3-year warranty option.",Audio,3520,35,1
+P00609,Nimbus Hub 53,"Nimbus Hub 53 — durable materials and compact desk-friendly design. Model P00609, 2-year warranty option.",Accessories,3310,0,1
+P00610,Aster Beat 13,"Aster Beat 13 — balanced audio and reliable wireless connectivity. Model P00610, 1-year warranty option.",Audio,2070,12,1
+P00611,Vector Sound 98,"Vector Sound 98 — balanced audio and reliable wireless connectivity. Model P00611, 4-year warranty option.",Audio,2710,24,1
+P00612,Aster View 32,"Aster View 32 — sharp colors and low-glare viewing for work. Model P00612, 3-year warranty option.",Monitors,29740,58,1
+P00613,Echo Air 52,"Echo Air 52 — SSD storage and efficient cooling for everyday productivity. Model P00613, 1-year warranty option.",Laptops,94980,59,1
+P00614,Orbit Band 29,"Orbit Band 29 — activity tracking and comfortable all-day wear. Model P00614, 2-year warranty option.",Wearables,6550,21,1
+P00615,Nova Shot 90,"Nova Shot 90 — clear imaging and responsive controls for creators. Model P00615, 2-year warranty option.",Cameras,55340,21,1
+P00616,Echo Fit 89,"Echo Fit 89 — activity tracking and comfortable all-day wear. Model P00616, 1-year warranty option.",Wearables,19550,15,1
+P00617,Nimbus Dock 85,"Nimbus Dock 85 — durable materials and compact desk-friendly design. Model P00617, 1-year warranty option.",Accessories,6210,30,1
+P00618,Vector Shot 63,"Vector Shot 63 — clear imaging and responsive controls for creators. Model P00618, 1-year warranty option.",Cameras,82630,0,1
+P00619,Orbit Watch 28,"Orbit Watch 28 — activity tracking and comfortable all-day wear. Model P00619, 3-year warranty option.",Wearables,16070,53,1
+P00620,Zenith Keys 91,"Zenith Keys 91 — durable materials and compact desk-friendly design. Model P00620, 4-year warranty option.",Accessories,1660,0,1
+P00621,Luma Fit 43,"Luma Fit 43 — activity tracking and comfortable all-day wear. Model P00621, 4-year warranty option.",Wearables,19640,44,1
+P00622,Echo Pulse 41,"Echo Pulse 41 — activity tracking and comfortable all-day wear. Model P00622, 1-year warranty option.",Wearables,9790,44,1
+P00623,Nimbus Sound 34,"Nimbus Sound 34 — balanced audio and reliable wireless connectivity. Model P00623, 2-year warranty option.",Audio,2590,3,1
+P00624,Axiom Watch 28,"Axiom Watch 28 — activity tracking and comfortable all-day wear. Model P00624, 2-year warranty option.",Wearables,11900,59,1
+P00625,Vector Dock 16,"Vector Dock 16 — durable materials and compact desk-friendly design. Model P00625, 1-year warranty option.",Accessories,1040,40,1
+P00626,Volt Wave 29,"Volt Wave 29 — balanced audio and reliable wireless connectivity. Model P00626, 2-year warranty option.",Audio,8500,0,1
+P00627,Volt Beat 35,"Volt Beat 35 — balanced audio and reliable wireless connectivity. Model P00627, 4-year warranty option.",Audio,14490,36,1
+P00628,Axiom Snap 83,"Axiom Snap 83 — clear imaging and responsive controls for creators. Model P00628, 2-year warranty option.",Cameras,63760,14,1
+P00629,Flux Buds 70,"Flux Buds 70 — balanced audio and reliable wireless connectivity. Model P00629, 4-year warranty option.",Audio,1750,27,1
+P00630,Nova Cam 68,"Nova Cam 68 — clear imaging and responsive controls for creators. Model P00630, 1-year warranty option.",Cameras,34050,46,1
+P00631,Nimbus Wave 15,"Nimbus Wave 15 — balanced audio and reliable wireless connectivity. Model P00631, 2-year warranty option.",Audio,12940,40,1
+P00632,Flux Buds 98,"Flux Buds 98 — balanced audio and reliable wireless connectivity. Model P00632, 3-year warranty option.",Audio,4900,15,1
+P00633,Luma Buds 40,"Luma Buds 40 — balanced audio and reliable wireless connectivity. Model P00633, 1-year warranty option.",Audio,9510,26,1
+P00634,Orbit Band 59,"Orbit Band 59 — activity tracking and comfortable all-day wear. Model P00634, 4-year warranty option.",Wearables,3670,40,1
+P00635,Pixel Snap 56,"Pixel Snap 56 — clear imaging and responsive controls for creators. Model P00635, 3-year warranty option.",Cameras,16000,49,1
+P00636,Luma Shot 69,"Luma Shot 69 — clear imaging and responsive controls for creators. Model P00636, 4-year warranty option.",Cameras,53410,0,1
+P00637,Echo Pulse 18,"Echo Pulse 18 — activity tracking and comfortable all-day wear. Model P00637, 3-year warranty option.",Wearables,5440,18,1
+P00638,Aster Beat 21,"Aster Beat 21 — balanced audio and reliable wireless connectivity. Model P00638, 2-year warranty option.",Audio,17480,16,1
+P00639,Nova Pulse 20,"Nova Pulse 20 — activity tracking and comfortable all-day wear. Model P00639, 1-year warranty option.",Wearables,7920,42,1
+P00640,Zenith Hub 84,"Zenith Hub 84 — durable materials and compact desk-friendly design. Model P00640, 2-year warranty option.",Accessories,10130,1,1
+P00641,Orbit Vision 21,"Orbit Vision 21 — sharp colors and low-glare viewing for work. Model P00641, 1-year warranty option.",Monitors,18900,20,1
+P00642,Vector Air 99,"Vector Air 99 — SSD storage and efficient cooling for everyday productivity. Model P00642, 4-year warranty option.",Laptops,83410,27,1
+P00643,Echo Buds 49,"Echo Buds 49 — balanced audio and reliable wireless connectivity. Model P00643, 4-year warranty option.",Audio,8240,16,1
+P00644,Orbit Pulse 26,"Orbit Pulse 26 — activity tracking and comfortable all-day wear. Model P00644, 3-year warranty option.",Wearables,8160,29,1
+P00645,Pixel Focus 84,"Pixel Focus 84 — clear imaging and responsive controls for creators. Model P00645, 3-year warranty option.",Cameras,80210,0,1
+P00646,Orbit Focus 37,"Orbit Focus 37 — clear imaging and responsive controls for creators. Model P00646, 3-year warranty option.",Cameras,34710,31,1
+P00647,Aster Panel 97,"Aster Panel 97 — sharp colors and low-glare viewing for work. Model P00647, 3-year warranty option.",Monitors,46980,23,1
+P00648,Volt Cam 86,"Volt Cam 86 — clear imaging and responsive controls for creators. Model P00648, 4-year warranty option.",Cameras,11440,28,1
+P00649,Axiom Snap 57,"Axiom Snap 57 — clear imaging and responsive controls for creators. Model P00649, 1-year warranty option.",Cameras,55730,11,1
+P00650,Nova Snap 58,"Nova Snap 58 — clear imaging and responsive controls for creators. Model P00650, 1-year warranty option.",Cameras,34250,20,1
+P00651,Nimbus Watch 92,"Nimbus Watch 92 — activity tracking and comfortable all-day wear. Model P00651, 2-year warranty option.",Wearables,15920,20,1
+P00652,Luma Studio 14,"Luma Studio 14 — SSD storage and efficient cooling for everyday productivity. Model P00652, 1-year warranty option.",Laptops,103950,61,1
+P00653,Echo Wave 44,"Echo Wave 44 — balanced audio and reliable wireless connectivity. Model P00653, 1-year warranty option.",Audio,16390,50,1
+P00654,Flux Studio 58,"Flux Studio 58 — SSD storage and efficient cooling for everyday productivity. Model P00654, 3-year warranty option.",Laptops,51080,63,1
+P00655,Aster Watch 41,"Aster Watch 41 — activity tracking and comfortable all-day wear. Model P00655, 1-year warranty option.",Wearables,20330,2,1
+P00656,Aster Fit 69,"Aster Fit 69 — activity tracking and comfortable all-day wear. Model P00656, 1-year warranty option.",Wearables,5090,21,1
+P00657,Echo Watch 50,"Echo Watch 50 — activity tracking and comfortable all-day wear. Model P00657, 4-year warranty option.",Wearables,1690,19,1
+P00658,Aster Snap 99,"Aster Snap 99 — clear imaging and responsive controls for creators. Model P00658, 4-year warranty option.",Cameras,45950,58,1
+P00659,Flux Cam 44,"Flux Cam 44 — clear imaging and responsive controls for creators. Model P00659, 4-year warranty option.",Cameras,47850,33,1
+P00660,Luma Watch 47,"Luma Watch 47 — activity tracking and comfortable all-day wear. Model P00660, 1-year warranty option.",Wearables,7510,0,1
+P00661,Volt Band 91,"Volt Band 91 — activity tracking and comfortable all-day wear. Model P00661, 1-year warranty option.",Wearables,18550,0,1
+P00662,Volt Screen 49,"Volt Screen 49 — sharp colors and low-glare viewing for work. Model P00662, 4-year warranty option.",Monitors,9330,45,1
+P00663,Vector Studio 21,"Vector Studio 21 — SSD storage and efficient cooling for everyday productivity. Model P00663, 1-year warranty option.",Laptops,38560,52,1
+P00664,Luma Snap 40,"Luma Snap 40 — clear imaging and responsive controls for creators. Model P00664, 2-year warranty option.",Cameras,58020,14,1
+P00665,Echo Vision 60,"Echo Vision 60 — sharp colors and low-glare viewing for work. Model P00665, 1-year warranty option.",Monitors,23020,38,1
+P00666,Volt Beat 95,"Volt Beat 95 — balanced audio and reliable wireless connectivity. Model P00666, 1-year warranty option.",Audio,16990,26,1
+P00667,Pixel Cam 56,"Pixel Cam 56 — clear imaging and responsive controls for creators. Model P00667, 1-year warranty option.",Cameras,10850,0,1
+P00668,Axiom Vision 20,"Axiom Vision 20 — sharp colors and low-glare viewing for work. Model P00668, 2-year warranty option.",Monitors,20590,30,1
+P00669,Nimbus Buds 22,"Nimbus Buds 22 — balanced audio and reliable wireless connectivity. Model P00669, 3-year warranty option.",Audio,10030,52,1
+P00670,Nimbus Pro 41,"Nimbus Pro 41 — SSD storage and efficient cooling for everyday productivity. Model P00670, 4-year warranty option.",Laptops,57960,0,1
+P00671,Orbit Pulse 60,"Orbit Pulse 60 — activity tracking and comfortable all-day wear. Model P00671, 2-year warranty option.",Wearables,16060,7,1
+P00672,Echo View 16,"Echo View 16 — sharp colors and low-glare viewing for work. Model P00672, 3-year warranty option.",Monitors,12030,0,1
+P00673,Echo Hub 29,"Echo Hub 29 — durable materials and compact desk-friendly design. Model P00673, 3-year warranty option.",Accessories,690,0,1
+P00674,Orbit Pulse 11,"Orbit Pulse 11 — activity tracking and comfortable all-day wear. Model P00674, 1-year warranty option.",Wearables,8130,17,1
+P00675,Volt Wave 21,"Volt Wave 21 — balanced audio and reliable wireless connectivity. Model P00675, 3-year warranty option.",Audio,2970,62,1
+P00676,Vector Snap 77,"Vector Snap 77 — clear imaging and responsive controls for creators. Model P00676, 2-year warranty option.",Cameras,75880,26,1
+P00677,Flux Pro 53,"Flux Pro 53 — SSD storage and efficient cooling for everyday productivity. Model P00677, 3-year warranty option.",Laptops,102860,0,1
+P00678,Nimbus Snap 19,"Nimbus Snap 19 — clear imaging and responsive controls for creators. Model P00678, 3-year warranty option.",Cameras,70130,0,1
+P00679,Pixel Band 67,"Pixel Band 67 — activity tracking and comfortable all-day wear. Model P00679, 2-year warranty option.",Wearables,1560,20,1
+P00680,Orbit Hub 39,"Orbit Hub 39 — durable materials and compact desk-friendly design. Model P00680, 3-year warranty option.",Accessories,2660,62,1
+P00681,Axiom Wave 22,"Axiom Wave 22 — balanced audio and reliable wireless connectivity. Model P00681, 2-year warranty option.",Audio,5920,65,1
+P00682,Nimbus Focus 37,"Nimbus Focus 37 — clear imaging and responsive controls for creators. Model P00682, 4-year warranty option.",Cameras,67030,24,1
+P00683,Echo Hub 21,"Echo Hub 21 — durable materials and compact desk-friendly design. Model P00683, 1-year warranty option.",Accessories,870,4,1
+P00684,Flux Wave 20,"Flux Wave 20 — balanced audio and reliable wireless connectivity. Model P00684, 4-year warranty option.",Audio,8980,29,1
+P00685,Orbit Shot 63,"Orbit Shot 63 — clear imaging and responsive controls for creators. Model P00685, 4-year warranty option.",Cameras,50250,56,1
+P00686,Zenith Focus 80,"Zenith Focus 80 — clear imaging and responsive controls for creators. Model P00686, 1-year warranty option.",Cameras,13870,0,1
+P00687,Flux Focus 41,"Flux Focus 41 — clear imaging and responsive controls for creators. Model P00687, 1-year warranty option.",Cameras,75290,1,1
+P00688,Nova Sound 99,"Nova Sound 99 — balanced audio and reliable wireless connectivity. Model P00688, 3-year warranty option.",Audio,15700,0,1
+P00689,Nova Vision 37,"Nova Vision 37 — sharp colors and low-glare viewing for work. Model P00689, 2-year warranty option.",Monitors,41850,0,1
+P00690,Nimbus Watch 36,"Nimbus Watch 36 — activity tracking and comfortable all-day wear. Model P00690, 3-year warranty option.",Wearables,21230,43,1
+P00691,Orbit Fit 11,"Orbit Fit 11 — activity tracking and comfortable all-day wear. Model P00691, 4-year warranty option.",Wearables,19120,0,1
+P00692,Volt Dock 89,"Volt Dock 89 — durable materials and compact desk-friendly design. Model P00692, 3-year warranty option.",Accessories,4420,47,1
+P00693,Luma Focus 12,"Luma Focus 12 — clear imaging and responsive controls for creators. Model P00693, 2-year warranty option.",Cameras,18360,0,1
+P00694,Luma Focus 54,"Luma Focus 54 — clear imaging and responsive controls for creators. Model P00694, 2-year warranty option.",Cameras,30960,63,1
+P00695,Zenith Panel 91,"Zenith Panel 91 — sharp colors and low-glare viewing for work. Model P00695, 2-year warranty option.",Monitors,14960,22,1
+P00696,Flux Hub 41,"Flux Hub 41 — durable materials and compact desk-friendly design. Model P00696, 4-year warranty option.",Accessories,10530,45,1
+P00697,Zenith Pro 25,"Zenith Pro 25 — SSD storage and efficient cooling for everyday productivity. Model P00697, 2-year warranty option.",Laptops,45240,24,1
+P00698,Aster Focus 40,"Aster Focus 40 — clear imaging and responsive controls for creators. Model P00698, 3-year warranty option.",Cameras,61430,44,1
+P00699,Aster Beat 19,"Aster Beat 19 — balanced audio and reliable wireless connectivity. Model P00699, 4-year warranty option.",Audio,8760,55,1
+P00700,Zenith Vision 96,"Zenith Vision 96 — sharp colors and low-glare viewing for work. Model P00700, 3-year warranty option.",Monitors,27830,27,1
+P00701,Luma Hub 27,"Luma Hub 27 — durable materials and compact desk-friendly design. Model P00701, 3-year warranty option.",Accessories,2970,19,1
+P00702,Axiom Pulse 23,"Axiom Pulse 23 — activity tracking and comfortable all-day wear. Model P00702, 3-year warranty option.",Wearables,1700,63,1
+P00703,Echo Hub 27,"Echo Hub 27 — durable materials and compact desk-friendly design. Model P00703, 3-year warranty option.",Accessories,5110,0,1
+P00704,Flux Charge 34,"Flux Charge 34 — durable materials and compact desk-friendly design. Model P00704, 4-year warranty option.",Accessories,1870,54,1
+P00705,Axiom Band 78,"Axiom Band 78 — activity tracking and comfortable all-day wear. Model P00705, 4-year warranty option.",Wearables,19070,0,1
+P00706,Echo Cam 71,"Echo Cam 71 — clear imaging and responsive controls for creators. Model P00706, 1-year warranty option.",Cameras,50560,0,1
+P00707,Orbit Hub 37,"Orbit Hub 37 — durable materials and compact desk-friendly design. Model P00707, 2-year warranty option.",Accessories,1300,40,1
+P00708,Echo Air 86,"Echo Air 86 — SSD storage and efficient cooling for everyday productivity. Model P00708, 2-year warranty option.",Laptops,71170,65,1
+P00709,Nova Hub 97,"Nova Hub 97 — durable materials and compact desk-friendly design. Model P00709, 3-year warranty option.",Accessories,11040,0,1
+P00710,Zenith Sound 93,"Zenith Sound 93 — balanced audio and reliable wireless connectivity. Model P00710, 4-year warranty option.",Audio,4380,60,1
+P00711,Luma Watch 17,"Luma Watch 17 — activity tracking and comfortable all-day wear. Model P00711, 2-year warranty option.",Wearables,16550,53,1
+P00712,Zenith Vision 32,"Zenith Vision 32 — sharp colors and low-glare viewing for work. Model P00712, 2-year warranty option.",Monitors,36040,14,1
+P00713,Luma Watch 72,"Luma Watch 72 — activity tracking and comfortable all-day wear. Model P00713, 3-year warranty option.",Wearables,13500,51,1
+P00714,Volt Air 96,"Volt Air 96 — SSD storage and efficient cooling for everyday productivity. Model P00714, 4-year warranty option.",Laptops,33460,30,1
+P00715,Pixel Pulse 37,"Pixel Pulse 37 — activity tracking and comfortable all-day wear. Model P00715, 4-year warranty option.",Wearables,9870,35,1
+P00716,Echo Hub 37,"Echo Hub 37 — durable materials and compact desk-friendly design. Model P00716, 3-year warranty option.",Accessories,8600,14,1
+P00717,Luma Pro 64,"Luma Pro 64 — SSD storage and efficient cooling for everyday productivity. Model P00717, 2-year warranty option.",Laptops,97010,0,1
+P00718,Axiom Pro 84,"Axiom Pro 84 — SSD storage and efficient cooling for everyday productivity. Model P00718, 2-year warranty option.",Laptops,68730,11,1
+P00719,Aster Panel 84,"Aster Panel 84 — sharp colors and low-glare viewing for work. Model P00719, 1-year warranty option.",Monitors,24430,18,1
+P00720,Pixel Air 35,"Pixel Air 35 — SSD storage and efficient cooling for everyday productivity. Model P00720, 2-year warranty option.",Laptops,99070,2,1
+P00721,Nimbus Screen 13,"Nimbus Screen 13 — sharp colors and low-glare viewing for work. Model P00721, 3-year warranty option.",Monitors,37230,60,1
+P00722,Luma Charge 52,"Luma Charge 52 — durable materials and compact desk-friendly design. Model P00722, 4-year warranty option.",Accessories,5240,46,1
+P00723,Nimbus Sound 31,"Nimbus Sound 31 — balanced audio and reliable wireless connectivity. Model P00723, 3-year warranty option.",Audio,13040,0,1
+P00724,Vector Air 22,"Vector Air 22 — SSD storage and efficient cooling for everyday productivity. Model P00724, 2-year warranty option.",Laptops,35280,62,1
+P00725,Orbit Buds 35,"Orbit Buds 35 — balanced audio and reliable wireless connectivity. Model P00725, 1-year warranty option.",Audio,5880,30,1
+P00726,Nimbus Panel 53,"Nimbus Panel 53 — sharp colors and low-glare viewing for work. Model P00726, 2-year warranty option.",Monitors,27910,49,1
+P00727,Flux Air 72,"Flux Air 72 — SSD storage and efficient cooling for everyday productivity. Model P00727, 2-year warranty option.",Laptops,41480,10,1
+P00728,Aster Fit 21,"Aster Fit 21 — activity tracking and comfortable all-day wear. Model P00728, 1-year warranty option.",Wearables,5320,5,1
+P00729,Axiom Pulse 24,"Axiom Pulse 24 — activity tracking and comfortable all-day wear. Model P00729, 2-year warranty option.",Wearables,6270,51,1
+P00730,Zenith Studio 11,"Zenith Studio 11 — SSD storage and efficient cooling for everyday productivity. Model P00730, 3-year warranty option.",Laptops,57200,0,1
+P00731,Zenith Book 33,"Zenith Book 33 — SSD storage and efficient cooling for everyday productivity. Model P00731, 3-year warranty option.",Laptops,97530,42,1
+P00732,Flux Pro 83,"Flux Pro 83 — SSD storage and efficient cooling for everyday productivity. Model P00732, 2-year warranty option.",Laptops,48670,51,1
+P00733,Pixel Fit 62,"Pixel Fit 62 — activity tracking and comfortable all-day wear. Model P00733, 1-year warranty option.",Wearables,15350,0,1
+P00734,Volt Book 87,"Volt Book 87 — SSD storage and efficient cooling for everyday productivity. Model P00734, 1-year warranty option.",Laptops,60920,17,1
+P00735,Nova Keys 90,"Nova Keys 90 — durable materials and compact desk-friendly design. Model P00735, 3-year warranty option.",Accessories,2610,12,1
+P00736,Zenith Beat 27,"Zenith Beat 27 — balanced audio and reliable wireless connectivity. Model P00736, 2-year warranty option.",Audio,8410,52,1
+P00737,Echo Watch 36,"Echo Watch 36 — activity tracking and comfortable all-day wear. Model P00737, 2-year warranty option.",Wearables,6250,13,1
+P00738,Aster Screen 33,"Aster Screen 33 — sharp colors and low-glare viewing for work. Model P00738, 4-year warranty option.",Monitors,13520,8,1
+P00739,Nova Fit 42,"Nova Fit 42 — activity tracking and comfortable all-day wear. Model P00739, 4-year warranty option.",Wearables,10600,0,1
+P00740,Nova Watch 76,"Nova Watch 76 — activity tracking and comfortable all-day wear. Model P00740, 1-year warranty option.",Wearables,18380,52,1
+P00741,Axiom Beat 82,"Axiom Beat 82 — balanced audio and reliable wireless connectivity. Model P00741, 3-year warranty option.",Audio,11020,52,1
+P00742,Vector Wave 78,"Vector Wave 78 — balanced audio and reliable wireless connectivity. Model P00742, 2-year warranty option.",Audio,9620,51,1
+P00743,Axiom Beat 88,"Axiom Beat 88 — balanced audio and reliable wireless connectivity. Model P00743, 1-year warranty option.",Audio,14460,65,1
+P00744,Orbit Panel 58,"Orbit Panel 58 — sharp colors and low-glare viewing for work. Model P00744, 3-year warranty option.",Monitors,43500,55,1
+P00745,Zenith Fit 52,"Zenith Fit 52 — activity tracking and comfortable all-day wear. Model P00745, 3-year warranty option.",Wearables,12700,52,1
+P00746,Vector Book 19,"Vector Book 19 — SSD storage and efficient cooling for everyday productivity. Model P00746, 2-year warranty option.",Laptops,90110,15,1
+P00747,Nimbus Charge 92,"Nimbus Charge 92 — durable materials and compact desk-friendly design. Model P00747, 1-year warranty option.",Accessories,5480,41,1
+P00748,Orbit Watch 75,"Orbit Watch 75 — activity tracking and comfortable all-day wear. Model P00748, 2-year warranty option.",Wearables,19120,0,1
+P00749,Echo Charge 16,"Echo Charge 16 — durable materials and compact desk-friendly design. Model P00749, 4-year warranty option.",Accessories,6640,0,1
+P00750,Nova Beat 92,"Nova Beat 92 — balanced audio and reliable wireless connectivity. Model P00750, 1-year warranty option.",Audio,14830,65,1
+P00751,Zenith Air 87,"Zenith Air 87 — SSD storage and efficient cooling for everyday productivity. Model P00751, 3-year warranty option.",Laptops,51020,6,1
+P00752,Flux Studio 59,"Flux Studio 59 — SSD storage and efficient cooling for everyday productivity. Model P00752, 4-year warranty option.",Laptops,75810,15,1
+P00753,Pixel Watch 68,"Pixel Watch 68 — activity tracking and comfortable all-day wear. Model P00753, 4-year warranty option.",Wearables,8940,51,1
+P00754,Vector Fit 54,"Vector Fit 54 — activity tracking and comfortable all-day wear. Model P00754, 4-year warranty option.",Wearables,3410,36,1
+P00755,Echo Studio 86,"Echo Studio 86 — SSD storage and efficient cooling for everyday productivity. Model P00755, 3-year warranty option.",Laptops,40120,15,1
+P00756,Aster Book 20,"Aster Book 20 — SSD storage and efficient cooling for everyday productivity. Model P00756, 2-year warranty option.",Laptops,65290,57,1
+P00757,Flux Pulse 71,"Flux Pulse 71 — activity tracking and comfortable all-day wear. Model P00757, 2-year warranty option.",Wearables,17060,28,1
+P00758,Luma Focus 40,"Luma Focus 40 — clear imaging and responsive controls for creators. Model P00758, 3-year warranty option.",Cameras,25570,63,1
+P00759,Zenith Pro 98,"Zenith Pro 98 — SSD storage and efficient cooling for everyday productivity. Model P00759, 2-year warranty option.",Laptops,93150,46,1
+P00760,Volt Snap 75,"Volt Snap 75 — clear imaging and responsive controls for creators. Model P00760, 2-year warranty option.",Cameras,76660,3,1
+P00761,Axiom Beat 52,"Axiom Beat 52 — balanced audio and reliable wireless connectivity. Model P00761, 4-year warranty option.",Audio,5150,10,1
+P00762,Nimbus Dock 83,"Nimbus Dock 83 — durable materials and compact desk-friendly design. Model P00762, 2-year warranty option.",Accessories,3840,12,1
+P00763,Orbit Panel 85,"Orbit Panel 85 — sharp colors and low-glare viewing for work. Model P00763, 3-year warranty option.",Monitors,12780,4,1
+P00764,Flux Air 82,"Flux Air 82 — SSD storage and efficient cooling for everyday productivity. Model P00764, 4-year warranty option.",Laptops,31010,0,1
+P00765,Aster Air 46,"Aster Air 46 — SSD storage and efficient cooling for everyday productivity. Model P00765, 4-year warranty option.",Laptops,53290,45,1
+P00766,Aster Watch 15,"Aster Watch 15 — activity tracking and comfortable all-day wear. Model P00766, 1-year warranty option.",Wearables,2820,50,1
+P00767,Axiom Focus 25,"Axiom Focus 25 — clear imaging and responsive controls for creators. Model P00767, 4-year warranty option.",Cameras,27970,60,1
+P00768,Vector Cam 30,"Vector Cam 30 — clear imaging and responsive controls for creators. Model P00768, 3-year warranty option.",Cameras,87830,23,1
+P00769,Orbit Snap 87,"Orbit Snap 87 — clear imaging and responsive controls for creators. Model P00769, 3-year warranty option.",Cameras,59750,29,1
+P00770,Nimbus Studio 43,"Nimbus Studio 43 — SSD storage and efficient cooling for everyday productivity. Model P00770, 4-year warranty option.",Laptops,98060,8,1
+P00771,Luma Panel 63,"Luma Panel 63 — sharp colors and low-glare viewing for work. Model P00771, 1-year warranty option.",Monitors,8510,52,1
+P00772,Vector Panel 95,"Vector Panel 95 — sharp colors and low-glare viewing for work. Model P00772, 1-year warranty option.",Monitors,38620,19,1
+P00773,Nova Wave 90,"Nova Wave 90 — balanced audio and reliable wireless connectivity. Model P00773, 3-year warranty option.",Audio,7590,54,1
+P00774,Volt Watch 37,"Volt Watch 37 — activity tracking and comfortable all-day wear. Model P00774, 1-year warranty option.",Wearables,1670,0,1
+P00775,Zenith Keys 16,"Zenith Keys 16 — durable materials and compact desk-friendly design. Model P00775, 4-year warranty option.",Accessories,10520,16,1
+P00776,Orbit Keys 54,"Orbit Keys 54 — durable materials and compact desk-friendly design. Model P00776, 4-year warranty option.",Accessories,5770,59,1
+P00777,Nova Charge 72,"Nova Charge 72 — durable materials and compact desk-friendly design. Model P00777, 2-year warranty option.",Accessories,5810,59,1
+P00778,Vector Wave 15,"Vector Wave 15 — balanced audio and reliable wireless connectivity. Model P00778, 1-year warranty option.",Audio,16050,9,1
+P00779,Pixel View 79,"Pixel View 79 — sharp colors and low-glare viewing for work. Model P00779, 2-year warranty option.",Monitors,11160,26,1
+P00780,Pixel Pro 64,"Pixel Pro 64 — SSD storage and efficient cooling for everyday productivity. Model P00780, 2-year warranty option.",Laptops,38180,3,1
+P00781,Luma Book 61,"Luma Book 61 — SSD storage and efficient cooling for everyday productivity. Model P00781, 2-year warranty option.",Laptops,39660,0,1
+P00782,Flux Pulse 14,"Flux Pulse 14 — activity tracking and comfortable all-day wear. Model P00782, 2-year warranty option.",Wearables,6840,52,1
+P00783,Vector Shot 98,"Vector Shot 98 — clear imaging and responsive controls for creators. Model P00783, 3-year warranty option.",Cameras,38470,0,1
+P00784,Orbit Sound 65,"Orbit Sound 65 — balanced audio and reliable wireless connectivity. Model P00784, 4-year warranty option.",Audio,16840,60,1
+P00785,Echo Pro 85,"Echo Pro 85 — SSD storage and efficient cooling for everyday productivity. Model P00785, 2-year warranty option.",Laptops,88200,40,1
+P00786,Luma Book 87,"Luma Book 87 — SSD storage and efficient cooling for everyday productivity. Model P00786, 2-year warranty option.",Laptops,66310,38,1
+P00787,Nimbus Charge 35,"Nimbus Charge 35 — durable materials and compact desk-friendly design. Model P00787, 1-year warranty option.",Accessories,3610,0,1
+P00788,Echo Wave 46,"Echo Wave 46 — balanced audio and reliable wireless connectivity. Model P00788, 3-year warranty option.",Audio,16590,60,1
+P00789,Zenith Beat 22,"Zenith Beat 22 — balanced audio and reliable wireless connectivity. Model P00789, 3-year warranty option.",Audio,15300,2,1
+P00790,Vector Book 49,"Vector Book 49 — SSD storage and efficient cooling for everyday productivity. Model P00790, 4-year warranty option.",Laptops,60330,0,1
+P00791,Pixel Pro 74,"Pixel Pro 74 — SSD storage and efficient cooling for everyday productivity. Model P00791, 4-year warranty option.",Laptops,49110,0,1
+P00792,Pixel Vision 81,"Pixel Vision 81 — sharp colors and low-glare viewing for work. Model P00792, 4-year warranty option.",Monitors,36530,52,1
+P00793,Nova Watch 38,"Nova Watch 38 — activity tracking and comfortable all-day wear. Model P00793, 3-year warranty option.",Wearables,12710,14,1
+P00794,Vector Buds 95,"Vector Buds 95 — balanced audio and reliable wireless connectivity. Model P00794, 2-year warranty option.",Audio,13200,64,1
+P00795,Volt Keys 55,"Volt Keys 55 — durable materials and compact desk-friendly design. Model P00795, 1-year warranty option.",Accessories,6820,43,1
+P00796,Vector Buds 70,"Vector Buds 70 — balanced audio and reliable wireless connectivity. Model P00796, 2-year warranty option.",Audio,7470,17,1
+P00797,Axiom Focus 33,"Axiom Focus 33 — clear imaging and responsive controls for creators. Model P00797, 3-year warranty option.",Cameras,39410,0,1
+P00798,Flux Keys 50,"Flux Keys 50 — durable materials and compact desk-friendly design. Model P00798, 2-year warranty option.",Accessories,3580,0,1
+P00799,Axiom Band 76,"Axiom Band 76 — activity tracking and comfortable all-day wear. Model P00799, 3-year warranty option.",Wearables,15480,16,1
+P00800,Orbit View 13,"Orbit View 13 — sharp colors and low-glare viewing for work. Model P00800, 4-year warranty option.",Monitors,28650,48,1
+P00801,Zenith Book 55,"Zenith Book 55 — SSD storage and efficient cooling for everyday productivity. Model P00801, 2-year warranty option.",Laptops,34500,1,1
+P00802,Nova Beat 21,"Nova Beat 21 — balanced audio and reliable wireless connectivity. Model P00802, 1-year warranty option.",Audio,8640,40,1
+P00803,Flux Keys 91,"Flux Keys 91 — durable materials and compact desk-friendly design. Model P00803, 3-year warranty option.",Accessories,2930,0,1
+P00804,Echo Book 34,"Echo Book 34 — SSD storage and efficient cooling for everyday productivity. Model P00804, 2-year warranty option.",Laptops,103800,32,1
+P00805,Luma Beat 82,"Luma Beat 82 — balanced audio and reliable wireless connectivity. Model P00805, 1-year warranty option.",Audio,9350,6,1
+P00806,Nova Studio 77,"Nova Studio 77 — SSD storage and efficient cooling for everyday productivity. Model P00806, 1-year warranty option.",Laptops,67200,61,1
+P00807,Aster Vision 58,"Aster Vision 58 — sharp colors and low-glare viewing for work. Model P00807, 3-year warranty option.",Monitors,45880,48,1
+P00808,Orbit Air 50,"Orbit Air 50 — SSD storage and efficient cooling for everyday productivity. Model P00808, 3-year warranty option.",Laptops,34860,28,1
+P00809,Volt Sound 27,"Volt Sound 27 — balanced audio and reliable wireless connectivity. Model P00809, 3-year warranty option.",Audio,2560,7,1
+P00810,Luma Studio 57,"Luma Studio 57 — SSD storage and efficient cooling for everyday productivity. Model P00810, 2-year warranty option.",Laptops,71620,44,1
+P00811,Pixel Pro 63,"Pixel Pro 63 — SSD storage and efficient cooling for everyday productivity. Model P00811, 2-year warranty option.",Laptops,55640,0,1
+P00812,Nimbus Wave 10,"Nimbus Wave 10 — balanced audio and reliable wireless connectivity. Model P00812, 1-year warranty option.",Audio,12310,2,1
+P00813,Zenith Charge 96,"Zenith Charge 96 — durable materials and compact desk-friendly design. Model P00813, 1-year warranty option.",Accessories,4740,58,1
+P00814,Aster Panel 89,"Aster Panel 89 — sharp colors and low-glare viewing for work. Model P00814, 4-year warranty option.",Monitors,39500,20,1
+P00815,Axiom Charge 67,"Axiom Charge 67 — durable materials and compact desk-friendly design. Model P00815, 4-year warranty option.",Accessories,6290,18,1
+P00816,Aster Beat 85,"Aster Beat 85 — balanced audio and reliable wireless connectivity. Model P00816, 2-year warranty option.",Audio,6670,50,1
+P00817,Orbit Charge 99,"Orbit Charge 99 — durable materials and compact desk-friendly design. Model P00817, 1-year warranty option.",Accessories,11960,64,1
+P00818,Vector Air 30,"Vector Air 30 — SSD storage and efficient cooling for everyday productivity. Model P00818, 2-year warranty option.",Laptops,107100,0,1
+P00819,Luma Pulse 95,"Luma Pulse 95 — activity tracking and comfortable all-day wear. Model P00819, 1-year warranty option.",Wearables,7270,14,1
+P00820,Flux Book 39,"Flux Book 39 — SSD storage and efficient cooling for everyday productivity. Model P00820, 2-year warranty option.",Laptops,74880,64,1
+P00821,Volt Screen 26,"Volt Screen 26 — sharp colors and low-glare viewing for work. Model P00821, 1-year warranty option.",Monitors,46480,27,1
+P00822,Aster Pro 14,"Aster Pro 14 — SSD storage and efficient cooling for everyday productivity. Model P00822, 1-year warranty option.",Laptops,89390,42,1
+P00823,Echo Studio 86,"Echo Studio 86 — SSD storage and efficient cooling for everyday productivity. Model P00823, 1-year warranty option.",Laptops,38390,45,1
+P00824,Nimbus Sound 87,"Nimbus Sound 87 — balanced audio and reliable wireless connectivity. Model P00824, 4-year warranty option.",Audio,5240,65,1
+P00825,Vector Keys 35,"Vector Keys 35 — durable materials and compact desk-friendly design. Model P00825, 4-year warranty option.",Accessories,7420,0,1
+P00826,Volt Hub 25,"Volt Hub 25 — durable materials and compact desk-friendly design. Model P00826, 1-year warranty option.",Accessories,7500,58,1
+P00827,Luma Cam 32,"Luma Cam 32 — clear imaging and responsive controls for creators. Model P00827, 3-year warranty option.",Cameras,89130,52,1
+P00828,Echo Wave 68,"Echo Wave 68 — balanced audio and reliable wireless connectivity. Model P00828, 1-year warranty option.",Audio,9630,58,1
+P00829,Aster Pro 79,"Aster Pro 79 — SSD storage and efficient cooling for everyday productivity. Model P00829, 4-year warranty option.",Laptops,52370,9,1
+P00830,Aster Shot 71,"Aster Shot 71 — clear imaging and responsive controls for creators. Model P00830, 2-year warranty option.",Cameras,16770,40,1
+P00831,Aster Watch 89,"Aster Watch 89 — activity tracking and comfortable all-day wear. Model P00831, 1-year warranty option.",Wearables,17580,14,1
+P00832,Echo Air 53,"Echo Air 53 — SSD storage and efficient cooling for everyday productivity. Model P00832, 4-year warranty option.",Laptops,103750,51,1
+P00833,Volt Studio 54,"Volt Studio 54 — SSD storage and efficient cooling for everyday productivity. Model P00833, 2-year warranty option.",Laptops,96170,61,1
+P00834,Orbit View 96,"Orbit View 96 — sharp colors and low-glare viewing for work. Model P00834, 3-year warranty option.",Monitors,41380,65,1
+P00835,Orbit Screen 92,"Orbit Screen 92 — sharp colors and low-glare viewing for work. Model P00835, 1-year warranty option.",Monitors,42520,6,1
+P00836,Orbit Shot 34,"Orbit Shot 34 — clear imaging and responsive controls for creators. Model P00836, 1-year warranty option.",Cameras,80620,0,1
+P00837,Zenith Studio 73,"Zenith Studio 73 — SSD storage and efficient cooling for everyday productivity. Model P00837, 1-year warranty option.",Laptops,97010,7,1
+P00838,Volt Keys 15,"Volt Keys 15 — durable materials and compact desk-friendly design. Model P00838, 4-year warranty option.",Accessories,10990,60,1
+P00839,Echo Vision 55,"Echo Vision 55 — sharp colors and low-glare viewing for work. Model P00839, 2-year warranty option.",Monitors,34850,58,1
+P00840,Nova Buds 96,"Nova Buds 96 — balanced audio and reliable wireless connectivity. Model P00840, 2-year warranty option.",Audio,5630,54,1
+P00841,Aster Band 93,"Aster Band 93 — activity tracking and comfortable all-day wear. Model P00841, 1-year warranty option.",Wearables,13680,18,1
+P00842,Volt Pro 81,"Volt Pro 81 — SSD storage and efficient cooling for everyday productivity. Model P00842, 3-year warranty option.",Laptops,72550,17,1
+P00843,Nova Watch 52,"Nova Watch 52 — activity tracking and comfortable all-day wear. Model P00843, 4-year warranty option.",Wearables,10630,13,1
+P00844,Aster Watch 88,"Aster Watch 88 — activity tracking and comfortable all-day wear. Model P00844, 1-year warranty option.",Wearables,19570,50,1
+P00845,Zenith Band 64,"Zenith Band 64 — activity tracking and comfortable all-day wear. Model P00845, 1-year warranty option.",Wearables,18680,53,1
+P00846,Volt Focus 26,"Volt Focus 26 — clear imaging and responsive controls for creators. Model P00846, 1-year warranty option.",Cameras,75440,58,1
+P00847,Vector Snap 20,"Vector Snap 20 — clear imaging and responsive controls for creators. Model P00847, 3-year warranty option.",Cameras,83260,29,1
+P00848,Vector Air 38,"Vector Air 38 — SSD storage and efficient cooling for everyday productivity. Model P00848, 2-year warranty option.",Laptops,91120,2,1
+P00849,Aster Vision 30,"Aster Vision 30 — sharp colors and low-glare viewing for work. Model P00849, 3-year warranty option.",Monitors,24630,59,1
+P00850,Vector Sound 87,"Vector Sound 87 — balanced audio and reliable wireless connectivity. Model P00850, 4-year warranty option.",Audio,3590,7,1
+P00851,Volt View 68,"Volt View 68 — sharp colors and low-glare viewing for work. Model P00851, 4-year warranty option.",Monitors,45420,43,1
+P00852,Vector Pulse 35,"Vector Pulse 35 — activity tracking and comfortable all-day wear. Model P00852, 2-year warranty option.",Wearables,8570,0,1
+P00853,Vector Pulse 68,"Vector Pulse 68 — activity tracking and comfortable all-day wear. Model P00853, 1-year warranty option.",Wearables,16330,26,1
+P00854,Vector Pulse 98,"Vector Pulse 98 — activity tracking and comfortable all-day wear. Model P00854, 1-year warranty option.",Wearables,19050,31,1
+P00855,Aster Panel 64,"Aster Panel 64 — sharp colors and low-glare viewing for work. Model P00855, 2-year warranty option.",Monitors,29020,19,1
+P00856,Nova Focus 45,"Nova Focus 45 — clear imaging and responsive controls for creators. Model P00856, 1-year warranty option.",Cameras,33910,12,1
+P00857,Echo Buds 13,"Echo Buds 13 — balanced audio and reliable wireless connectivity. Model P00857, 3-year warranty option.",Audio,9990,24,1
+P00858,Nova Screen 85,"Nova Screen 85 — sharp colors and low-glare viewing for work. Model P00858, 2-year warranty option.",Monitors,14000,53,1
+P00859,Echo Cam 22,"Echo Cam 22 — clear imaging and responsive controls for creators. Model P00859, 4-year warranty option.",Cameras,86600,13,1
+P00860,Orbit Beat 26,"Orbit Beat 26 — balanced audio and reliable wireless connectivity. Model P00860, 1-year warranty option.",Audio,13210,0,1
+P00861,Axiom Vision 34,"Axiom Vision 34 — sharp colors and low-glare viewing for work. Model P00861, 4-year warranty option.",Monitors,30780,2,1
+P00862,Aster Panel 79,"Aster Panel 79 — sharp colors and low-glare viewing for work. Model P00862, 1-year warranty option.",Monitors,43860,0,1
+P00863,Volt Hub 63,"Volt Hub 63 — durable materials and compact desk-friendly design. Model P00863, 1-year warranty option.",Accessories,7010,22,1
+P00864,Echo Pulse 89,"Echo Pulse 89 — activity tracking and comfortable all-day wear. Model P00864, 1-year warranty option.",Wearables,2530,7,1
+P00865,Aster Charge 13,"Aster Charge 13 — durable materials and compact desk-friendly design. Model P00865, 2-year warranty option.",Accessories,7810,31,1
+P00866,Vector Cam 15,"Vector Cam 15 — clear imaging and responsive controls for creators. Model P00866, 4-year warranty option.",Cameras,67910,18,1
+P00867,Flux Pro 19,"Flux Pro 19 — SSD storage and efficient cooling for everyday productivity. Model P00867, 3-year warranty option.",Laptops,53050,53,1
+P00868,Vector Vision 60,"Vector Vision 60 — sharp colors and low-glare viewing for work. Model P00868, 3-year warranty option.",Monitors,23210,36,1
+P00869,Volt Vision 40,"Volt Vision 40 — sharp colors and low-glare viewing for work. Model P00869, 4-year warranty option.",Monitors,32030,55,1
+P00870,Echo Focus 38,"Echo Focus 38 — clear imaging and responsive controls for creators. Model P00870, 4-year warranty option.",Cameras,20450,4,1
+P00871,Flux Charge 13,"Flux Charge 13 — durable materials and compact desk-friendly design. Model P00871, 3-year warranty option.",Accessories,8590,43,1
+P00872,Nova Air 39,"Nova Air 39 — SSD storage and efficient cooling for everyday productivity. Model P00872, 4-year warranty option.",Laptops,94000,0,1
+P00873,Aster Book 21,"Aster Book 21 — SSD storage and efficient cooling for everyday productivity. Model P00873, 3-year warranty option.",Laptops,62690,40,1
+P00874,Zenith Dock 97,"Zenith Dock 97 — durable materials and compact desk-friendly design. Model P00874, 3-year warranty option.",Accessories,4840,16,1
+P00875,Pixel Sound 90,"Pixel Sound 90 — balanced audio and reliable wireless connectivity. Model P00875, 4-year warranty option.",Audio,14690,2,1
+P00876,Axiom Panel 48,"Axiom Panel 48 — sharp colors and low-glare viewing for work. Model P00876, 1-year warranty option.",Monitors,11960,0,1
+P00877,Pixel Hub 22,"Pixel Hub 22 — durable materials and compact desk-friendly design. Model P00877, 4-year warranty option.",Accessories,6910,45,1
+P00878,Luma Sound 20,"Luma Sound 20 — balanced audio and reliable wireless connectivity. Model P00878, 4-year warranty option.",Audio,5130,59,1
+P00879,Vector Dock 78,"Vector Dock 78 — durable materials and compact desk-friendly design. Model P00879, 4-year warranty option.",Accessories,7210,47,1
+P00880,Echo Pulse 39,"Echo Pulse 39 — activity tracking and comfortable all-day wear. Model P00880, 3-year warranty option.",Wearables,9010,4,1
+P00881,Luma Hub 70,"Luma Hub 70 — durable materials and compact desk-friendly design. Model P00881, 4-year warranty option.",Accessories,6660,60,1
+P00882,Zenith Hub 56,"Zenith Hub 56 — durable materials and compact desk-friendly design. Model P00882, 2-year warranty option.",Accessories,8610,15,1
+P00883,Zenith Studio 60,"Zenith Studio 60 — SSD storage and efficient cooling for everyday productivity. Model P00883, 1-year warranty option.",Laptops,78150,64,1
+P00884,Luma Book 35,"Luma Book 35 — SSD storage and efficient cooling for everyday productivity. Model P00884, 2-year warranty option.",Laptops,73030,55,1
+P00885,Nova View 70,"Nova View 70 — sharp colors and low-glare viewing for work. Model P00885, 2-year warranty option.",Monitors,28140,25,1
+P00886,Flux Keys 49,"Flux Keys 49 — durable materials and compact desk-friendly design. Model P00886, 2-year warranty option.",Accessories,10720,25,1
+P00887,Flux Dock 73,"Flux Dock 73 — durable materials and compact desk-friendly design. Model P00887, 4-year warranty option.",Accessories,11990,55,1
+P00888,Nimbus View 71,"Nimbus View 71 — sharp colors and low-glare viewing for work. Model P00888, 4-year warranty option.",Monitors,11040,33,1
+P00889,Pixel Snap 39,"Pixel Snap 39 — clear imaging and responsive controls for creators. Model P00889, 3-year warranty option.",Cameras,18850,26,1
+P00890,Pixel View 44,"Pixel View 44 — sharp colors and low-glare viewing for work. Model P00890, 1-year warranty option.",Monitors,41260,0,1
+P00891,Echo Vision 54,"Echo Vision 54 — sharp colors and low-glare viewing for work. Model P00891, 4-year warranty option.",Monitors,12190,0,1
+P00892,Echo Fit 13,"Echo Fit 13 — activity tracking and comfortable all-day wear. Model P00892, 4-year warranty option.",Wearables,18880,0,1
+P00893,Luma Pulse 25,"Luma Pulse 25 — activity tracking and comfortable all-day wear. Model P00893, 2-year warranty option.",Wearables,9020,0,1
+P00894,Vector Shot 23,"Vector Shot 23 — clear imaging and responsive controls for creators. Model P00894, 4-year warranty option.",Cameras,57530,1,1
+P00895,Zenith Fit 46,"Zenith Fit 46 — activity tracking and comfortable all-day wear. Model P00895, 4-year warranty option.",Wearables,21290,26,1
+P00896,Zenith Sound 71,"Zenith Sound 71 — balanced audio and reliable wireless connectivity. Model P00896, 2-year warranty option.",Audio,8130,55,1
+P00897,Vector Hub 32,"Vector Hub 32 — durable materials and compact desk-friendly design. Model P00897, 1-year warranty option.",Accessories,9210,40,1
+P00898,Axiom Focus 23,"Axiom Focus 23 — clear imaging and responsive controls for creators. Model P00898, 4-year warranty option.",Cameras,79710,22,1
+P00899,Volt Keys 15,"Volt Keys 15 — durable materials and compact desk-friendly design. Model P00899, 4-year warranty option.",Accessories,11250,55,1
+P00900,Volt Band 77,"Volt Band 77 — activity tracking and comfortable all-day wear. Model P00900, 1-year warranty option.",Wearables,9250,62,1
+P00901,Vector Focus 63,"Vector Focus 63 — clear imaging and responsive controls for creators. Model P00901, 3-year warranty option.",Cameras,52920,13,1
+P00902,Pixel Fit 56,"Pixel Fit 56 — activity tracking and comfortable all-day wear. Model P00902, 3-year warranty option.",Wearables,6810,47,1
+P00903,Nova Air 38,"Nova Air 38 — SSD storage and efficient cooling for everyday productivity. Model P00903, 1-year warranty option.",Laptops,53960,48,1
+P00904,Pixel Focus 33,"Pixel Focus 33 — clear imaging and responsive controls for creators. Model P00904, 4-year warranty option.",Cameras,82380,7,1
+P00905,Orbit Pulse 65,"Orbit Pulse 65 — activity tracking and comfortable all-day wear. Model P00905, 4-year warranty option.",Wearables,18970,0,1
+P00906,Flux Pulse 60,"Flux Pulse 60 — activity tracking and comfortable all-day wear. Model P00906, 3-year warranty option.",Wearables,3520,47,1
+P00907,Aster Hub 54,"Aster Hub 54 — durable materials and compact desk-friendly design. Model P00907, 2-year warranty option.",Accessories,9490,53,1
+P00908,Echo Screen 30,"Echo Screen 30 — sharp colors and low-glare viewing for work. Model P00908, 3-year warranty option.",Monitors,27430,12,1
+P00909,Axiom View 25,"Axiom View 25 — sharp colors and low-glare viewing for work. Model P00909, 3-year warranty option.",Monitors,46910,48,1
+P00910,Axiom Snap 82,"Axiom Snap 82 — clear imaging and responsive controls for creators. Model P00910, 3-year warranty option.",Cameras,79390,21,1
+P00911,Luma Vision 41,"Luma Vision 41 — sharp colors and low-glare viewing for work. Model P00911, 4-year warranty option.",Monitors,36110,11,1
+P00912,Flux Watch 78,"Flux Watch 78 — activity tracking and comfortable all-day wear. Model P00912, 2-year warranty option.",Wearables,16300,51,1
+P00913,Nova Watch 38,"Nova Watch 38 — activity tracking and comfortable all-day wear. Model P00913, 4-year warranty option.",Wearables,9690,55,1
+P00914,Aster Hub 58,"Aster Hub 58 — durable materials and compact desk-friendly design. Model P00914, 2-year warranty option.",Accessories,1740,0,1
+P00915,Nova Studio 34,"Nova Studio 34 — SSD storage and efficient cooling for everyday productivity. Model P00915, 4-year warranty option.",Laptops,103670,18,1
+P00916,Nova Wave 68,"Nova Wave 68 — balanced audio and reliable wireless connectivity. Model P00916, 2-year warranty option.",Audio,10010,6,1
+P00917,Echo Beat 42,"Echo Beat 42 — balanced audio and reliable wireless connectivity. Model P00917, 3-year warranty option.",Audio,5080,45,1
+P00918,Vector Fit 13,"Vector Fit 13 — activity tracking and comfortable all-day wear. Model P00918, 3-year warranty option.",Wearables,9210,1,1
+P00919,Volt Charge 50,"Volt Charge 50 — durable materials and compact desk-friendly design. Model P00919, 3-year warranty option.",Accessories,630,64,1
+P00920,Luma Wave 42,"Luma Wave 42 — balanced audio and reliable wireless connectivity. Model P00920, 2-year warranty option.",Audio,10510,24,1
+P00921,Volt Focus 79,"Volt Focus 79 — clear imaging and responsive controls for creators. Model P00921, 1-year warranty option.",Cameras,25800,59,1
+P00922,Orbit Air 87,"Orbit Air 87 — SSD storage and efficient cooling for everyday productivity. Model P00922, 2-year warranty option.",Laptops,41350,21,1
+P00923,Nova Keys 57,"Nova Keys 57 — durable materials and compact desk-friendly design. Model P00923, 3-year warranty option.",Accessories,1030,38,1
+P00924,Nova Pulse 11,"Nova Pulse 11 — activity tracking and comfortable all-day wear. Model P00924, 1-year warranty option.",Wearables,4610,22,1
+P00925,Volt Pro 73,"Volt Pro 73 — SSD storage and efficient cooling for everyday productivity. Model P00925, 3-year warranty option.",Laptops,72070,62,1
+P00926,Nova Buds 90,"Nova Buds 90 — balanced audio and reliable wireless connectivity. Model P00926, 1-year warranty option.",Audio,14910,46,1
+P00927,Luma Book 36,"Luma Book 36 — SSD storage and efficient cooling for everyday productivity. Model P00927, 4-year warranty option.",Laptops,34670,65,1
+P00928,Pixel Keys 32,"Pixel Keys 32 — durable materials and compact desk-friendly design. Model P00928, 1-year warranty option.",Accessories,3890,34,1
+P00929,Aster Studio 54,"Aster Studio 54 — SSD storage and efficient cooling for everyday productivity. Model P00929, 4-year warranty option.",Laptops,99820,51,1
+P00930,Pixel Dock 76,"Pixel Dock 76 — durable materials and compact desk-friendly design. Model P00930, 1-year warranty option.",Accessories,9650,9,1
+P00931,Luma Studio 62,"Luma Studio 62 — SSD storage and efficient cooling for everyday productivity. Model P00931, 4-year warranty option.",Laptops,92920,64,1
+P00932,Nimbus Charge 49,"Nimbus Charge 49 — durable materials and compact desk-friendly design. Model P00932, 3-year warranty option.",Accessories,7620,4,1
+P00933,Zenith Watch 82,"Zenith Watch 82 — activity tracking and comfortable all-day wear. Model P00933, 4-year warranty option.",Wearables,8430,0,1
+P00934,Nimbus Wave 66,"Nimbus Wave 66 — balanced audio and reliable wireless connectivity. Model P00934, 2-year warranty option.",Audio,4110,3,1
+P00935,Aster Book 49,"Aster Book 49 — SSD storage and efficient cooling for everyday productivity. Model P00935, 1-year warranty option.",Laptops,68060,33,1
+P00936,Nimbus Screen 77,"Nimbus Screen 77 — sharp colors and low-glare viewing for work. Model P00936, 1-year warranty option.",Monitors,23230,47,1
+P00937,Aster View 55,"Aster View 55 — sharp colors and low-glare viewing for work. Model P00937, 2-year warranty option.",Monitors,46160,31,1
+P00938,Orbit Fit 99,"Orbit Fit 99 — activity tracking and comfortable all-day wear. Model P00938, 3-year warranty option.",Wearables,20250,0,1
+P00939,Zenith Band 54,"Zenith Band 54 — activity tracking and comfortable all-day wear. Model P00939, 4-year warranty option.",Wearables,7040,64,1
+P00940,Nimbus Pro 14,"Nimbus Pro 14 — SSD storage and efficient cooling for everyday productivity. Model P00940, 4-year warranty option.",Laptops,55980,30,1
+P00941,Zenith Air 98,"Zenith Air 98 — SSD storage and efficient cooling for everyday productivity. Model P00941, 4-year warranty option.",Laptops,87360,56,1
+P00942,Echo Beat 93,"Echo Beat 93 — balanced audio and reliable wireless connectivity. Model P00942, 3-year warranty option.",Audio,8580,14,1
+P00943,Nimbus Dock 61,"Nimbus Dock 61 — durable materials and compact desk-friendly design. Model P00943, 3-year warranty option.",Accessories,10920,42,1
+P00944,Flux Shot 52,"Flux Shot 52 — clear imaging and responsive controls for creators. Model P00944, 4-year warranty option.",Cameras,61140,56,1
+P00945,Luma Charge 19,"Luma Charge 19 — durable materials and compact desk-friendly design. Model P00945, 2-year warranty option.",Accessories,1720,11,1
+P00946,Axiom Air 32,"Axiom Air 32 — SSD storage and efficient cooling for everyday productivity. Model P00946, 1-year warranty option.",Laptops,75750,52,1
+P00947,Flux Air 31,"Flux Air 31 — SSD storage and efficient cooling for everyday productivity. Model P00947, 2-year warranty option.",Laptops,91440,35,1
+P00948,Echo Vision 61,"Echo Vision 61 — sharp colors and low-glare viewing for work. Model P00948, 2-year warranty option.",Monitors,45880,61,1
+P00949,Zenith Pulse 80,"Zenith Pulse 80 — activity tracking and comfortable all-day wear. Model P00949, 2-year warranty option.",Wearables,2570,62,1
+P00950,Volt Book 12,"Volt Book 12 — SSD storage and efficient cooling for everyday productivity. Model P00950, 3-year warranty option.",Laptops,58250,48,1
+P00951,Nova Vision 70,"Nova Vision 70 — sharp colors and low-glare viewing for work. Model P00951, 1-year warranty option.",Monitors,32150,29,1
+P00952,Vector Panel 19,"Vector Panel 19 — sharp colors and low-glare viewing for work. Model P00952, 1-year warranty option.",Monitors,34450,43,1
+P00953,Pixel Hub 30,"Pixel Hub 30 — durable materials and compact desk-friendly design. Model P00953, 3-year warranty option.",Accessories,2670,5,1
+P00954,Pixel Band 35,"Pixel Band 35 — activity tracking and comfortable all-day wear. Model P00954, 1-year warranty option.",Wearables,20450,0,1
+P00955,Echo Watch 20,"Echo Watch 20 — activity tracking and comfortable all-day wear. Model P00955, 3-year warranty option.",Wearables,9510,0,1
+P00956,Echo Wave 68,"Echo Wave 68 — balanced audio and reliable wireless connectivity. Model P00956, 2-year warranty option.",Audio,8370,20,1
+P00957,Echo Vision 96,"Echo Vision 96 — sharp colors and low-glare viewing for work. Model P00957, 4-year warranty option.",Monitors,13020,48,1
+P00958,Flux Keys 25,"Flux Keys 25 — durable materials and compact desk-friendly design. Model P00958, 2-year warranty option.",Accessories,11840,37,1
+P00959,Zenith Buds 34,"Zenith Buds 34 — balanced audio and reliable wireless connectivity. Model P00959, 4-year warranty option.",Audio,10650,33,1
+P00960,Pixel Studio 15,"Pixel Studio 15 — SSD storage and efficient cooling for everyday productivity. Model P00960, 3-year warranty option.",Laptops,102740,13,1
+P00961,Zenith Watch 20,"Zenith Watch 20 — activity tracking and comfortable all-day wear. Model P00961, 3-year warranty option.",Wearables,19090,16,1
+P00962,Flux Keys 94,"Flux Keys 94 — durable materials and compact desk-friendly design. Model P00962, 4-year warranty option.",Accessories,6650,3,1
+P00963,Axiom Beat 77,"Axiom Beat 77 — balanced audio and reliable wireless connectivity. Model P00963, 2-year warranty option.",Audio,15090,14,1
+P00964,Vector Screen 40,"Vector Screen 40 — sharp colors and low-glare viewing for work. Model P00964, 3-year warranty option.",Monitors,20030,44,1
+P00965,Aster Cam 24,"Aster Cam 24 — clear imaging and responsive controls for creators. Model P00965, 2-year warranty option.",Cameras,33300,0,1
+P00966,Axiom View 73,"Axiom View 73 — sharp colors and low-glare viewing for work. Model P00966, 2-year warranty option.",Monitors,10510,57,1
+P00967,Nimbus View 79,"Nimbus View 79 — sharp colors and low-glare viewing for work. Model P00967, 1-year warranty option.",Monitors,41520,33,1
+P00968,Volt Screen 11,"Volt Screen 11 — sharp colors and low-glare viewing for work. Model P00968, 2-year warranty option.",Monitors,32660,6,1
+P00969,Vector View 71,"Vector View 71 — sharp colors and low-glare viewing for work. Model P00969, 2-year warranty option.",Monitors,12520,45,1
+P00970,Pixel Studio 76,"Pixel Studio 76 — SSD storage and efficient cooling for everyday productivity. Model P00970, 3-year warranty option.",Laptops,68900,23,1
+P00971,Orbit Screen 29,"Orbit Screen 29 — sharp colors and low-glare viewing for work. Model P00971, 1-year warranty option.",Monitors,24270,46,1
+P00972,Axiom Keys 59,"Axiom Keys 59 — durable materials and compact desk-friendly design. Model P00972, 4-year warranty option.",Accessories,3620,58,1
+P00973,Vector Focus 50,"Vector Focus 50 — clear imaging and responsive controls for creators. Model P00973, 2-year warranty option.",Cameras,12330,0,1
+P00974,Luma Fit 52,"Luma Fit 52 — activity tracking and comfortable all-day wear. Model P00974, 2-year warranty option.",Wearables,11170,26,1
+P00975,Pixel Snap 76,"Pixel Snap 76 — clear imaging and responsive controls for creators. Model P00975, 4-year warranty option.",Cameras,32600,63,1
+P00976,Vector Snap 80,"Vector Snap 80 — clear imaging and responsive controls for creators. Model P00976, 1-year warranty option.",Cameras,42710,54,1
+P00977,Orbit Panel 51,"Orbit Panel 51 — sharp colors and low-glare viewing for work. Model P00977, 3-year warranty option.",Monitors,25590,14,1
+P00978,Orbit Band 60,"Orbit Band 60 — activity tracking and comfortable all-day wear. Model P00978, 1-year warranty option.",Wearables,19200,20,1
+P00979,Nimbus Screen 87,"Nimbus Screen 87 — sharp colors and low-glare viewing for work. Model P00979, 4-year warranty option.",Monitors,23540,24,1
+P00980,Echo Sound 45,"Echo Sound 45 — balanced audio and reliable wireless connectivity. Model P00980, 2-year warranty option.",Audio,6710,43,1
+P00981,Vector Book 81,"Vector Book 81 — SSD storage and efficient cooling for everyday productivity. Model P00981, 3-year warranty option.",Laptops,103220,7,1
+P00982,Axiom Screen 66,"Axiom Screen 66 — sharp colors and low-glare viewing for work. Model P00982, 2-year warranty option.",Monitors,12830,40,1
+P00983,Nova Book 63,"Nova Book 63 — SSD storage and efficient cooling for everyday productivity. Model P00983, 4-year warranty option.",Laptops,59920,43,1
+P00984,Luma Dock 86,"Luma Dock 86 — durable materials and compact desk-friendly design. Model P00984, 3-year warranty option.",Accessories,1270,18,1
+P00985,Nimbus Cam 50,"Nimbus Cam 50 — clear imaging and responsive controls for creators. Model P00985, 1-year warranty option.",Cameras,18640,18,1
+P00986,Echo Focus 77,"Echo Focus 77 — clear imaging and responsive controls for creators. Model P00986, 3-year warranty option.",Cameras,68460,59,1
+P00987,Nimbus Band 28,"Nimbus Band 28 — activity tracking and comfortable all-day wear. Model P00987, 4-year warranty option.",Wearables,14690,23,1
+P00988,Luma Panel 60,"Luma Panel 60 — sharp colors and low-glare viewing for work. Model P00988, 3-year warranty option.",Monitors,46100,54,1
+P00989,Nova Keys 10,"Nova Keys 10 — durable materials and compact desk-friendly design. Model P00989, 1-year warranty option.",Accessories,8840,33,1
+P00990,Pixel Beat 91,"Pixel Beat 91 — balanced audio and reliable wireless connectivity. Model P00990, 1-year warranty option.",Audio,10010,15,1
+P00991,Aster View 58,"Aster View 58 — sharp colors and low-glare viewing for work. Model P00991, 4-year warranty option.",Monitors,28440,43,1
+P00992,Orbit Band 36,"Orbit Band 36 — activity tracking and comfortable all-day wear. Model P00992, 4-year warranty option.",Wearables,14460,65,1
+P00993,Vector Studio 49,"Vector Studio 49 — SSD storage and efficient cooling for everyday productivity. Model P00993, 3-year warranty option.",Laptops,57780,0,1
+P00994,Nova Keys 24,"Nova Keys 24 — durable materials and compact desk-friendly design. Model P00994, 4-year warranty option.",Accessories,7850,64,1
+P00995,Luma Book 34,"Luma Book 34 — SSD storage and efficient cooling for everyday productivity. Model P00995, 2-year warranty option.",Laptops,41440,38,1
+P00996,Axiom Vision 76,"Axiom Vision 76 — sharp colors and low-glare viewing for work. Model P00996, 2-year warranty option.",Monitors,11220,0,1
+P00997,Echo Charge 93,"Echo Charge 93 — durable materials and compact desk-friendly design. Model P00997, 2-year warranty option.",Accessories,9900,21,1
+P00998,Volt Dock 88,"Volt Dock 88 — durable materials and compact desk-friendly design. Model P00998, 1-year warranty option.",Accessories,6560,13,1
+P00999,Nimbus Wave 80,"Nimbus Wave 80 — balanced audio and reliable wireless connectivity. Model P00999, 4-year warranty option.",Audio,2170,36,1
+P01000,Zenith Pulse 80,"Zenith Pulse 80 — activity tracking and comfortable all-day wear. Model P01000, 1-year warranty option.",Wearables,13340,1,1

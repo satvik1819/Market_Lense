@@ -1,0 +1,21 @@
+id,title,description,category,price,stock,version
+P00001,AeroBook 14,Lightweight 14-inch laptop with 16GB RAM and all-day battery for programming.,Laptops,54990,12,1
+P00002,CodePro 15,"15-inch developer laptop with 32GB memory, SSD storage and a fast processor.",Laptops,64990,7,1
+P00003,NovaLite 13,"Portable 13-inch laptop with 8GB memory, USB-C charging and a bright display.",Laptops,48990,18,1
+P00004,TitanBook 16,16-inch workstation laptop with a dedicated GPU and 1TB SSD.,Laptops,72900,0,1
+P00005,ZenCore 14,Slim 14-inch laptop with a fingerprint reader and 16GB RAM.,Laptops,59990,0,1
+P00006,CloudPad 14,Entry-level 14-inch laptop with SSD storage for students and online classes.,Laptops,42490,22,1
+P00007,WorkMate 15,15-inch business laptop with a backlit keyboard and long battery life.,Laptops,57990,4,1
+P00008,DevStation 16,16-inch programming laptop with 16GB memory and dual cooling fans.,Laptops,59500,2,1
+P00009,NoteAir 13,Compact 13-inch laptop with a light aluminium chassis.,Laptops,39990,0,1
+P00010,PixelBook 14,Premium 14-inch touchscreen laptop with a high resolution panel.,Laptops,67000,11,1
+P00011,PulseFit Band,Activity tracker with heart-rate monitoring and seven-day battery life.,Wearables,2999,50,1
+P00012,WaveSound ANC,Wireless over-ear headphones with active noise cancellation.,Audio,7499,13,1
+P00013,VoltCharge 65,Compact GaN 65W multi-port USB-C wall charger.,Accessories,2499,45,1
+P00014,UltraView 27,27-inch IPS monitor with 1440p resolution and adjustable stand.,Monitors,18999,9,1
+P00015,TypeFlow TKL,Tenkeyless mechanical keyboard with tactile switches.,Accessories,4999,17,1
+P00016,FocusCam 4K,Compact mirrorless camera with 4K recording and face autofocus.,Cameras,28999,5,1
+P00017,BoomBox Mini,Compact wireless speaker with Bluetooth 5.3 and 10-hour battery.,Audio,3499,24,1
+P00018,BoomBox Mini Plus,Compact wireless speaker with Bluetooth 5.3 and 10-hour battery.,Audio,3799,6,1
+P00019,DeskHub Pro,Eight-port USB-C desk hub with Ethernet and HDMI output.,Accessories,5799,0,1
+P00020,TrailCam 2,Weather-resistant action camera with electronic stabilization.,Cameras,11999,8,1

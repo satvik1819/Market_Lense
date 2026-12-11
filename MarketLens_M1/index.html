@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#5146e5" />
+  <meta name="description" content="SMART MARKET PLACE SEARCH AND REALTIME ANALYITICS SYSTEM — a local marketplace catalogue and algorithm performance notebook." />
+  <title>SMART MARKET PLACE SEARCH AND REALTIME ANALYITICS SYSTEM </title>
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#page-content">Skip to content</a>
+
+  <header class="masthead" id="masthead">
+    <div class="mast-row">
+      <a class="brand" href="#overview" data-route="overview" aria-label="SMART MARKET PLACE SEARCH AND REALTIME ANALYITICS SYSTEM home">
+        <span class="brand-mark" aria-hidden="true">SM</span>
+        <span class="brand-words"><b>SMART MARKET PLACE SEARCH AND REALTIME ANALYITICS SYSTEM</b></span>
+      </a>
+
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">Menu</button>
+
+      <nav class="mast-nav" id="mast-nav" aria-label="Primary">
+        <a href="#overview" data-route="overview" class="nav-tab active">Overview</a>
+        <a href="#catalogue" data-route="catalogue" class="nav-tab">Catalogue</a>
+        <a href="#evidence" data-route="evidence" class="nav-tab">Evidence</a>
+      </nav>
+
+      <div class="mast-tools">
+        <span class="connection"><span class="status-okay"></span>Offline · local</span>
+        <button class="tool-btn" id="theme-toggle" aria-label="Switch colour theme" title="Switch colour theme"><span data-icon="moon"></span></button>
+        <button class="tool-btn" data-action="run-checks"><span data-icon="check-circle"></span><span class="tool-label">Run checks</span></button>
+        <button class="tool-btn solid" data-action="export-report"><span data-icon="download"></span><span class="tool-label">Export M1 + M2</span></button>
+      </div>
+    </div>
+
+    <div class="rail" aria-label="Sessions">
+      <div class="rail-head"><span class="rail-title">Sessions 1–12</span><span class="rail-here"><span id="crumb-current">Overview</span></span></div>
+      <ol class="rail-steps" id="rail-steps">
+        <li><a href="#session-1" data-route="session-1" class="rail-step"><span class="rail-no">01</span><span class="rail-name">Computational Models</span></a></li>
+        <li><a href="#session-2" data-route="session-2" class="rail-step"><span class="rail-no">02</span><span class="rail-name">Memory &amp; Hardware</span></a></li>
+        <li><a href="#session-3" data-route="session-3" class="rail-step"><span class="rail-no">03</span><span class="rail-name">Amortised Buffers</span></a></li>
+        <li><a href="#session-4" data-route="session-4" class="rail-step"><span class="rail-no">04</span><span class="rail-name">Hash &amp; Fingerprints</span></a></li>
+        <li><a href="#session-5" data-route="session-5" class="rail-step"><span class="rail-no">05</span><span class="rail-name">Profiling Studio</span></a></li>
+        <li><a href="#session-6" data-route="session-6" class="rail-step rail-final"><span class="rail-no">06</span><span class="rail-name">Milestone M1</span></a></li>
+        <li><a href="#session-7" data-route="session-7" class="rail-step"><span class="rail-no">07</span><span class="rail-name">Range Queries</span></a></li>
+        <li><a href="#session-8" data-route="session-8" class="rail-step"><span class="rail-no">08</span><span class="rail-name">Persistent Snapshots</span></a></li>
+        <li><a href="#session-9" data-route="session-9" class="rail-step"><span class="rail-no">09</span><span class="rail-name">Suffix Arrays &amp; LCP</span></a></li>
+        <li><a href="#session-10" data-route="session-10" class="rail-step"><span class="rail-no">10</span><span class="rail-name">Suffix Automata</span></a></li>
+        <li><a href="#session-11" data-route="session-11" class="rail-step"><span class="rail-no">11</span><span class="rail-name">Category Trees</span></a></li>
+        <li><a href="#session-12" data-route="session-12" class="rail-step rail-final"><span class="rail-no">12</span><span class="rail-name">Offline Queries · M2</span></a></li>
+      </ol>
+    </div>
+  </header>
+
+  <main class="page-content" id="page-content"><div class="loading-placeholder">Preparing the lab notebook…</div></main>
+
+  <footer class="page-footer">
+    <span>SMART MARKET PLACE SEARCH AND REALTIME ANALYITICS SYSTEM · Algorithm Engineering for Data Systems · 26CS5206E</span>
+    <span>Deterministic fixture · browser-local benchmarks · M2 release</span>
+  </footer>
+
+  <div class="toast-stack" id="toast-stack" role="status" aria-live="polite"></div>
+  <script src="src/data.js"></script>
+  <script src="src/engine.js"></script>
+  <script src="src/app.js"></script>
+</body>
+</html>

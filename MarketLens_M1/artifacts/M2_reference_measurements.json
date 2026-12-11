@@ -1,0 +1,132 @@
+{
+  "release": "M2",
+  "sessions": {
+    "10": {
+      "sample": "ababaabbaba",
+      "stateCount": 16,
+      "queries": [
+        {
+          "query": "aba",
+          "actual": true,
+          "expected": true
+        },
+        {
+          "query": "baa",
+          "actual": true,
+          "expected": true
+        },
+        {
+          "query": "bab",
+          "actual": true,
+          "expected": true
+        },
+        {
+          "query": "xyz",
+          "actual": false,
+          "expected": false
+        },
+        {
+          "query": "abba",
+          "actual": true,
+          "expected": true
+        }
+      ]
+    },
+    "11": {
+      "path": [
+        7,
+        9
+      ],
+      "pathSum": 36
+    },
+    "12": {
+      "queries": [
+        {
+          "l": 0,
+          "r": 20
+        },
+        {
+          "l": 10,
+          "r": 45
+        },
+        {
+          "l": 30,
+          "r": 80
+        },
+        {
+          "l": 0,
+          "r": 120
+        },
+        {
+          "l": 70,
+          "r": 110
+        }
+      ],
+      "moAnswers": [
+        19,
+        31,
+        43,
+        87,
+        36
+      ],
+      "naiveDistinct": [
+        19,
+        31,
+        43,
+        87,
+        36
+      ],
+      "moPointerMoves": 380,
+      "sqrtSums": [
+        159,
+        317,
+        446,
+        1072,
+        339
+      ],
+      "sortedBlockCountLE8": 6
+    },
+    "07": {
+      "fenwickRange": 77,
+      "lazyRange": 93
+    },
+    "08": {
+      "versionTotals": [
+        85,
+        99,
+        120
+      ],
+      "oldVersionAfterUpdates": 85
+    },
+    "09": {
+      "documents": 20,
+      "textLength": 1555,
+      "suffixes": 1555,
+      "lcpSample": [
+        0,
+        14,
+        1,
+        2,
+        1,
+        3,
+        1,
+        1,
+        3,
+        1,
+        2,
+        1,
+        2,
+        2,
+        1,
+        1,
+        1,
+        2,
+        1,
+        0
+      ],
+      "query": "laptop",
+      "matchPositions": 10,
+      "matchingDocuments": 10
+    }
+  }
+}
